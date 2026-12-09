@@ -594,7 +594,7 @@
  },
  "entry_override": {},
  "news": {
-  "fetched": "2026-12-08 23:43",
+  "fetched": "2026-12-09 00:57",
   "days": 7,
   "items": [
    {
@@ -604,6 +604,15 @@
     "source": "Kotak Neo",
     "published": "2026-12-08 18:29",
     "score": 0.153,
+    "label": "Neutral"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "Sensex slips 71 points, Nifty ends marginally higher as investors await Fed decision",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSG1wZDYxVnZlU2tpM0JNa3hVOTlEYUdUd0lUUlFaZUFWczRadVcxck5qWENBcW1vUThtZ00yTzFUS1ZyR0tzX3M3bEJtMXR4UnhxWGdKSHRaY2xQcmhjcEFKbWJDQ0t3d2hZUWVLbzU1ODlobmpvN2NXcF9jRXFJTTZCMmF0SHV3NzVLYU55U0NjaHFqX2JYeC1FZGFiU3BFdURjbFhVN2luSGs4UVA1VA?oc=5",
+    "source": "The Indian Awaaz",
+    "published": "2026-12-08 17:53",
+    "score": 0.178,
     "label": "Neutral"
    },
    {
@@ -793,15 +802,6 @@
     "source": "HDFC Sky",
     "published": "2026-12-08 03:47",
     "score": 0.402,
-    "label": "Positive"
-   },
-   {
-    "symbol": "LAURUSLABS",
-    "title": "Laurus Labs profit rises 124% to \u20b9362 crore in Q1FY27 on CDMO surge",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU0hGeEZ2LVVKWDhpYjNOcjBkaDNWcGttYUdLMEY2Ry1UYWxKOFZqU0o2bzFCU2pVRGNBZFRTd3FtQ0VoODFMNHVHaEFkVktxVWtJVXhtMXk1LWhfTE05MHFrcnREbGNjS0NBQmhsMEYtZ3M4c2J0al8yYXg1eGFIMUdQQ3I1RjRnMFBjNnd6RlNGNXZOM1pnWng3SW8tMDM5aVVHV3EtQUVpQWZWb1V6WF9B?oc=5",
-    "source": "scanx.trade",
-    "published": "2026-12-08 02:16",
-    "score": 0.681,
     "label": "Positive"
    },
    {
@@ -1012,15 +1012,6 @@
     "label": "Positive"
    },
    {
-    "symbol": "ACUTAAS",
-    "title": "ACUTAAS CHEMICALS Share Price Today Up 7%",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR2lrTWE0TEJvOWQ2YUEydFZfd1M2OVVMcHQ5eTV3MHdYQ0MzOFRMVlVyVDVJd2FoWWlJUm5YM19sSjRjd2pmelNaVFNrWElmeEdjR2xxVl9wVUR5aXdVak5SQWpXRzVULTB3VnltMVpLY3lWYnRvVEpTT0t6YURyVzAyM2JRVGFvci1xZmx4Zl81d1NPRWc?oc=5",
-    "source": "Equitymaster",
-    "published": "2026-12-07 05:05",
-    "score": 0.0,
-    "label": "Neutral"
-   },
-   {
     "symbol": "MARKET",
     "title": "Stock Market Today: Sensex, Nifty Eye Higher Opening",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWlF1dTR4cDRRaERUSE1PRVhIdWhGY0Z3YVRmNUNaRkh2S3NfWDVpemFsRTg3b0RHNk9Tb2x0ZE90ak9DaTFlRzRzMHluRHM3UTdScWlvZ00tVG1WbjRjY29jcnJDU21vdGRnc0o0V3pNS3R1djdXOGttS2dXVGtIcnhkUHVJZTJhUGFRcDdsTGhyRDZYbkhnNFBUZ1lTTUJKRXYtSmFHZlhRTi1IQm5zNTVmYk01dlBQMTdEcmpoTzduZw?oc=5",
@@ -1219,30 +1210,12 @@
     "label": "Positive"
    },
    {
-    "symbol": "SYRMA",
-    "title": "ZETWERK Share Price Today - Zetwerk Manufacturing Business on NSE/BSE",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VQnRGZG1hdlpaMmc2XzBmMnZkTl9DLWFYUFRISnc4THdlS2RadVhlQU9Renh0XzN2S3d2d1h4QnlFekhkQ3hBbjlKRnhLTDFFR0ZFVnFmSHc4WDEtWVhEQk1xdUlXQVRCSEtOdEJSWkw3Zw?oc=5",
-    "source": "scanx.trade",
-    "published": "2026-12-05 05:59",
-    "score": 0.0,
-    "label": "Neutral"
-   },
-   {
     "symbol": "MARKET",
     "title": "Nifty tops 25,500 to hit 9-month high; banking stocks lead the rally",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNczZROVhBNUdrSUFLYlVwWWdSdi1Ya1BiVjA2cUNRMUlMNkktZHBaZGExVXRsbmd4V09OVmhIcjVRN0JoWVhnclFncVpmY1RwRHNzNVo5Nk45NE01VzZHbVlaaGFkTXRyWDJ4enpMcGE2WEh5SXFTbzBJSTdqWFdZYWl4dXA5X1dyNjNnUXZXRTVzOFhGYVlNOUlBNjVsNGNubGNPVFR6aDV3WkQtLXRqYzlmMVNfNmZGN0lBZkhhY9IBzAFBVV95cUxNMkRKNjc0N2hsZ0hQR2l5RHh3UGQ0OEV2UzU5VGg0UWFjRXBOeEZDYU4yUHlJSzlaNkhXTTNHZGlOSFRWRlJTejJ0V0lRcC1JdnIzai13LXpyWDlVazB6a05CUGk4bnJxMmdQajVzRjM2d2xhWm1VMkVSSWJKeDVnNHUyQmlPWnRNWEFZdDZpcUNKODVWNHg0cnBBbGRkVXFZMHB2a2EtUkowVXFSdHFPZlgyQkZGbXJSelYteDVwUTIyUV8wdGVrSUkxZEM?oc=5",
     "source": "The New Indian Express",
     "published": "2026-12-05 03:20",
     "score": 0.848,
-    "label": "Positive"
-   },
-   {
-    "symbol": "TDPOWERSYS",
-    "title": "Td Power Systems Stock Price Forecast. Should You Buy TDPOWERSYS.NS?",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BOXlQemRNVGZZamVWRGpXempldWx6Wkp0V1I1dmtKa2x3V3dIcndHQXZibVkxclgwQVh5MnVzQ3BlQ2NCQ3FNYVd6bGhyQU0zeWVrcg?oc=5",
-    "source": "StockInvest.us",
-    "published": "2026-12-04 12:48",
-    "score": 0.296,
     "label": "Positive"
    },
    {
@@ -1266,7 +1239,7 @@
    {
     "symbol": "MARKET",
     "title": "Sensex Today Ends 430 Points Higher | Nifty Above 25,650 | Paras Defence and Space Technologies Up 7%",
-    "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOUTlyM3g4RnlBZk5POVA3VXk5eWdQZTVqYXF6MUh5VWRSWEEtd0ZaMlRPbjFLaHZIVEtFa0F4Z1RndVpNOHVoNjNsZENYUW54QkVXM0h4Qy01V3BzMVhXcGV6NGVCTEJZN0lWTXFnRllOdlNEVHZocEZjRE9JcnlxNVlJbWl0azlaRVVILUhMSW4xX0dudkZZN0VHanlaVlBJc1p0MC1DM1oxUnFGdU1rZVMtYUJtUDhoRElYMXNpS3JPN21yMUZKUENGZnd1Zi1wRkdmci1fODdhd2g4Q3BYSTM2emJrOEVmUWVPaEo5S0QwcTNpLVA0S1d0WWw3NHZSX1FTdkFrRFh3RGdSbXkwdnJXYmthZ3Z6cmNPYlhHSGVaQlNPbzNXZHl0MGd2LW1jRHUteXY0bU5ESjk3QnBONng3clhJV3MyZEFqNGU2MUFxUXM?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOcWRYZkNleWZFMTk4dndEY2VvdzRWSzZaeElxVHJlNFRtcl9qdll1RkdnaHRhdDlINlk4MlRPRmw4d3R2cFdsRk1yd3hhMW5MQ3NZUUhDQ0RpNUt1OGhHajgzWVZqQU9GYkZYWEtmUTZQYXJRWC1ISXR2VVdkMkJ2T3hmSks0S04xdXladVlrYzI1T25RYjRsRnpYODVrWkNXSTlSVldyR3otV3c4MHVDTjBWWjdQcTBQN00wZUZzcmJXQ3AxQzJZTFFQR2s1UnVMNzBHWjUtOXZMdkxDdlB5a0JuTDl1YmhFcVh6bU9ud2xwdjdlZWhJVW1EdjE2cGtEZDF1dHBNRThMcHAzQnpBV0xMNGVXTi1vUE1oN25kaGxJYjdrV19vaVB2aEtGTmpyalY3OFd6UWVoZGVqQkVfdVY1UF9kVVhHNkM3NVRHbDlIV2FjcGp2aHp4eG1pRXBM?oc=5",
     "source": "Equitymaster",
     "published": "2026-12-04 10:28",
     "score": 0.477,
@@ -1544,15 +1517,6 @@
    },
    {
     "symbol": "MARKET",
-    "title": "Stock markets rebound in early trade after two days of decline; Sensex climbs 326 points",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaEk4cmluVkVmYmR6dk40dFBXZk5NcWVpMGFGYWZaVFFOS1BONEwtaWpQc0I2NmhwemlTVjR5RVVWYWhMVzJXR0lVNWJhSEp6dllZQ0loTl9ta0daOTNzblN1d3l2ZkFUZE84dUdoSTFXSzJoc1V4elkwY0VIU0psRjlpZ0pBZ185d19fVW52ODhYZ2o0ZFFWZTY4Yl9yUjN6Q0xyMXdhMGJld1ZWckFTV2tZZ1FZZ3pfd21YbXdtUVRucU1ZSDg5c2p0RTU2TFkyVmFqZFpJWlAyRGvSAegBQVVfeXFMTUllanQxQldxaXE1NkNlUXBmZFFxOWJnZHJCZFBleWw3RFFHZFYtZ2hrVDJhR0V3bFNrek42YkhGNHJTeE1RZTczQkZzWkprVVZzUzFTZWxqc2NFMW1Nc1N5RUE5dGdaczZJeXdtVkhTZDFLOUVRQXpIZ1hPTjI1cGdZWFl2akZtYU8zOF9QZ2drWlh6QjhwZEpySGF6NTI5YVluR194eGJtMHo0SGVjZk1MdjVFUnp4U3ZPT3NYRFFZQ0EtSjF5djFkSnB5RGo3OS05SzZOdnlGYzJQNFVVQkdIdTZvV1prcg?oc=5",
-    "source": "The New Indian Express",
-    "published": "2026-12-03 04:55",
-    "score": 0.0,
-    "label": "Neutral"
-   },
-   {
-    "symbol": "MARKET",
     "title": "Stock Market Today: Sensex, Nifty Open Higher",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjJ4U0hNZ3RKMTZLQ2ZFVEdaU3R2dkdYR3N1eG9MeVE3cl91ZnN3MkpIajFHZWtQdzBGMmZjNlVmUWFOQkFrWEttQzY5cFZ1YUsyVXhRaFZjd0Npa2ljTDZPTjBaT05ZcjJ1WFdsUU5leGEyLVdlLXVNRUxWbUVWQXFsT2w1OFdycVFuQkRVVm9NbzQ3el9USC1QSjdYcE1iM1RSNHpZNUJzbkRGaFhYQ3pTMHoya1hzVHZR?oc=5",
     "source": "HDFC Sky",
@@ -1580,11 +1544,11 @@
    },
    {
     "symbol": "MARKET",
-    "title": "Stock Of The Day \n\nBuy BSE Futures:\n\nSL 3950 Tgt 4035, 4070, 4100\nSebi approves launching of MSCI BSE India Index derivative contract \nIndex covers 85% of Indian markets \n\n#StockOfTheDay #BSE #BSEStock #SEBI #MSCI #StockMarket #ShareMarket #TradingIdeas",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON0dDbWNwX01pU3E1VVJKR0FjSnBxSFRwcmJwTXFHSXhvWU5UMmotdG40bVFrOU9yek8zVWg1XzBiOGs0RDdxbFlOdkhROUZVdV9uVTRPcnAxUHRRYlAwY0dEdUVtRXVTMzVocGlhUzRLbkJfVmRMWEZ4alh2YXlhVU5QQk9VMXU5RF9DdmFZdXdBXzdiT1BkTDJOVE84ZlMyRVpONDh4Q1hOM1drcHdZU3Z0UzRIVHFrdU80WkhaWnNsQXdvMHI0U040UUhoYVlWYVl1aC00RUxDY0JkdDdZcA?oc=5",
-    "source": "Facebook",
-    "published": "2026-12-03 03:14",
-    "score": 0.505,
+    "title": "Stock markets rebound in early trade: Sensex climbs 325.69 points; Nifty up 83.30 points",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZkJOQXJZVWZ5Vl9IZUxVMDFOR3VNRnVyNl9sLUgteFJ6QUpjV0hxeXF1U0M4S0l2MUpVQlNPVXV5NjdjdVd4bm5Fd2ZIVUVfYjUyWHBvVjIwaGpMUXJac1FXYWZmdWExOFlzT2EzRmY4dEFNVzNvdzgwSjlhbllJQWIwQU51T2pUcVR1WlRPRzVhUS1pYjBEUGZvR2NQWWVJUkVidndkRkc5SGFuTHhUU0RERVRpWjTSAbwBQVVfeXFMTkF5djBMUGVSOEEzVHNxYVhFODQzcm5YXzliM2N2MkdrVUw5NUJjS1UxdWh0VFpaRllLY3lUemVPRl9UdzhnQjJIUU1wRTdRT1lhVHhJd3RheDU0U1VFQXR4SENYZHdiSnJNRUlkRkswSHN0LXU4WUpJVFpCMm1Lb2pYQ281Sm5hNHNjQUdGZVRlQ3JaOS1yUXd0N2F2b1Ixd1ZqbkVxT0VHM1NUbHZnZHd2N2FyV0tVOW55Z2Y?oc=5",
+    "source": "Telegraph India",
+    "published": "2026-12-03 04:18",
+    "score": 0.649,
     "label": "Positive"
    },
    {
@@ -1852,7 +1816,7 @@
   "errors": []
  },
  "created": "2026-12-02T12:50:34",
- "last_updated": "2026-12-08T23:43:02",
+ "last_updated": "2026-12-09T00:57:50",
  "corp_actions": [],
  "fundamentals": {
   "AEROFLEX": {
@@ -1968,7 +1932,7 @@
  },
  "research": {
   "method": "auto",
-  "generated": "2026-12-08 23:43",
+  "generated": "2026-12-09 00:57",
   "title": "Stock by stock (auto-generated)",
   "stocks": {
    "AEROFLEX": {
@@ -2127,7 +2091,7 @@
     "symbol": "ACUTAAS",
     "name": "ACUTAAS CHEMICALS LIMITED",
     "view": "Bullish",
-    "view_score": 1.68,
+    "view_score": 1.73,
     "tone": "bull",
     "summary": "Close is only -0.0% below its 12-month high \u2014 relative strength near highs.",
     "why": "Near highs, strong earnings growth",
@@ -2162,7 +2126,7 @@
     "symbol": "LAURUSLABS",
     "name": "LAURUS LABS LIMITED",
     "view": "Strongest, bullish",
-    "view_score": 1.82,
+    "view_score": 1.76,
     "tone": "strong-bull",
     "summary": "Close is only 2.1% below its 12-month high \u2014 relative strength near highs.",
     "why": "Near highs, lowest volatility, stretched valuation",
@@ -2196,12 +2160,6 @@
       "kind": "catalyst",
       "source": "SwingScope data",
       "url": ""
-     },
-     {
-      "text": "[Results] Laurus Labs profit rises 124% to \u20b9362 crore in Q1FY27 on CDMO surge",
-      "kind": "catalyst",
-      "source": "scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU0hGeEZ2LVVKWDhpYjNOcjBkaDNWcGttYUdLMEY2Ry1UYWxKOFZqU0o2bzFCU2pVRGNBZFRTd3FtQ0VoODFMNHVHaEFkVktxVWtJVXhtMXk1LWhfTE05MHFrcnREbGNjS0NBQmhsMEYtZ3M4c2J0al8yYXg1eGFIMUdQQ3I1RjRnMFBjNnd6RlNGNXZOM1pnWng3SW8tMDM5aVVHV3EtQUVpQWZWb1V6WF9B?oc=5"
      },
      {
       "text": "[Guidance] LAURUSLABS Outlook for the Week",
@@ -2297,7 +2255,7 @@
     "symbol": "SYRMA",
     "name": "SYRMA SGS TECHNOLOGY LTD",
     "view": "Moderately bullish",
-    "view_score": 1.01,
+    "view_score": 1.02,
     "tone": "mod-bull",
     "summary": "9.4% below its 12-month high: a shallow pullback inside the uptrend.",
     "why": "Shallow pullback, strong earnings growth",
@@ -2344,7 +2302,7 @@
     "symbol": "TDPOWERSYS",
     "name": "TD POWER SYSTEMS LTD.",
     "view": "Neutral",
-    "view_score": 0.2,
+    "view_score": 0.19,
     "tone": "neutral",
     "summary": "18.0% below its 12-month high \u2014 consolidating after a big run.",
     "why": "Strong earnings growth, highest volatility",
