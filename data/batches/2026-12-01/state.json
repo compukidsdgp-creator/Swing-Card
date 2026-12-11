@@ -282,7 +282,7 @@
    },
    "2026-12-11": {
     "open": 477.05,
-    "close": 464.25,
+    "close": 465.95,
     "src": "yahoo"
    }
   },
@@ -329,7 +329,7 @@
    },
    "2026-12-11": {
     "open": 5337.0,
-    "close": 5392.8,
+    "close": 5413.2,
     "src": "yahoo"
    }
   },
@@ -376,7 +376,7 @@
    },
    "2026-12-11": {
     "open": 74.2,
-    "close": 75.01,
+    "close": 75.2,
     "src": "yahoo"
    }
   },
@@ -423,7 +423,7 @@
    },
    "2026-12-11": {
     "open": 4390.0,
-    "close": 4314.0,
+    "close": 4341.1,
     "src": "yahoo"
    }
   },
@@ -470,7 +470,7 @@
    },
    "2026-12-11": {
     "open": 4255.0,
-    "close": 4245.7,
+    "close": 4219.4,
     "src": "yahoo"
    }
   },
@@ -564,7 +564,7 @@
    },
    "2026-12-11": {
     "open": 46.7,
-    "close": 45.99,
+    "close": 46.0,
     "src": "yahoo"
    }
   },
@@ -611,7 +611,7 @@
    },
    "2026-12-11": {
     "open": 173.0,
-    "close": 173.08,
+    "close": 173.02,
     "src": "yahoo"
    }
   },
@@ -658,7 +658,7 @@
    },
    "2026-12-11": {
     "open": 1631.6,
-    "close": 1628.4,
+    "close": 1629.5,
     "src": "yahoo"
    }
   },
@@ -705,7 +705,7 @@
    },
    "2026-12-11": {
     "open": 650.0,
-    "close": 636.0,
+    "close": 642.95,
     "src": "yahoo"
    }
   },
@@ -752,23 +752,50 @@
    },
    "2026-12-11": {
     "open": 25590.35,
-    "close": 25659.15,
+    "close": 25846.05,
     "src": "yahoo"
    }
   }
  },
  "entry_override": {},
  "news": {
-  "fetched": "2026-12-11 06:04",
+  "fetched": "2026-12-11 07:18",
   "days": 7,
   "items": [
    {
     "symbol": "SANSERA",
-    "title": "Auto stocks outperform; Eicher Motors hits new; Tata Motors PV, M&M gain 2%",
+    "title": "D-St investors strike gold! 20 stocks across 6 global themes deliver multibagger returns in 2026",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTFFQYkNJaUVMd3huZlNHemhGbVdtVU5uODl0V0prTUV4OHUzcXRTRXI2MUxWblJ6U2RPRzN4UnNVeHFUNDZfX3VocDdhX3pTcTIyYnBSY1VSbDVEMEs5NngyYmV4RWtCb085LUs0RVhob3BVMExfclU0STFkZmE1N1h2ckI4eW5pTk5JREl4U0Vyb3JSVnFMbFgzMzhjb0dLRjQtY08tUEdZQnlCd1ZxY29Mak9tTmYwTS1nUkNBVmFrSjhJMmxpNUNPUlh6SUs0N0dRMENmYlU4YkIzWGg2MEhvdTBxcVlDal92OGtYUEdvbUpSTWU5VDF1UXRWUdIBgwJBVV95cUxOeGRqc1F5ZXVPMnktLXYyT254ZGxHRFBLOHBJUTdwUWZ5dGM2MUNyZVlRMGVDTnVJdEFTcXdpTVo2NURFaFRxeDlpcm1XVU9mY1BUOWR3Y2hET2F5UDdWXy1vajBoUEc4ZWJReTZEVEFDMmxFeEItNlJQUjZIUS1EMjF6cjV1SG9QV1BYcXJSa2hqTFd3bFJTTjV3TkhlMF9DV2NuMVg0UFRoblhwSWw0a3kzY2w4UFJrWmNxY1dxelpmdFBCVWRnRmRJbG9IMkd2MXhBdUhVUUxfTnFBOXZKZ19lMERyVklCaGhVXzJLOS1ObU9ZblBOd2hiLTBUeFVRNVZF?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-11 06:07",
+    "score": 0.42,
+    "label": "Positive"
+   },
+   {
+    "symbol": "SANSERA",
+    "title": "Auto stocks outperform; Eicher Motors hits new high; TaMo PV, M&M gain 2%",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXNRT0VRaGZ0UXFVZjlJc1VNT0p2VWJBNTV4TU15b2ZhQXowcXAxYjI3STc5S0JnMG9ULTdYTVdCQUk5eXVYQ2JPWW5RSUFnV1M4MzhkUlR3aHV5T2FqYWNBWktTQjREdll6Vl9GbmU2X0lzQWloZ0RxN3JuWXZobkltMi1FQXVMaVlPY1dXdEJWUjlacGlTaXdhUXAxLTVsXzVPQ056WnFkWThQMHB2OVVuYy10eXRZX0kxbnZ2azZXdEVUazRFVExJNWoxUUFKLXNvVtIB2gFBVV95cUxNTF9IRE5rZ1J3UFNPanY2VVREd0t6WmFCSllvcm9fNnY1MzNiLXpLQVRCN3RhYUdBV0J2a3JfeklDaWZwMFRqV2pvQzE5OE5SQnFjcFVpcktETS1JOXc1N2tYLXdLVWhXME9qNThQc3czZVlmNkltRktLbjlLeDB2RmpqUFZiemNRcUFLeGZQYndNRFcwc3VFR3E1NnNYWU5Mb3VvSkZqeW53bFhvNHRxQVRrMzh4a3M5MkN1alpya3I0S0FObXVmMUd1clNpQndHZnR1RldfU3VSQQ?oc=5",
     "source": "Business Standard",
     "published": "2026-12-11 05:40",
-    "score": 0.586,
+    "score": 0.681,
+    "label": "Positive"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "India VIX Rises 3.65% to 15.05 Amid Market Sell-Off",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS1RmTEY2NC1pVGsycW4za0FpUVhNVmRLNWNYYXlWc0dFUFpQVXF3YlNJOE50S1llbmFHb3puSlk0U1JmYkxSYXotdmVFU085LWZHNTRtdUE2Q2hvVkw5UzFaZkRIZjRkZndnLVM0ZF9LTFFUcTliTVZsdW04SW82eXduMnoxd252ZVdGWG9TMzFENGtKczdGenZmd29ocjNTcTVPT0ZmN3pYb2FhemQtTTFNQmluQ2c1M0VQZVZHNzIwX3l5bk9rRlh0OA?oc=5",
+    "source": "HDFC Sky",
+    "published": "2026-12-11 05:26",
+    "score": 0.0,
+    "label": "Neutral"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "Sensex, Nifty turn flat after falling in early trade",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVHV1dHp6RTBwR3RUVXdpSjY1M2NvY1VUbFg2al9ONWstU24wbjBtSzZ2TGRNdjNrNnJDUnV5a091cXNpU2JuVXBBaXFyTVRwOTN2R0NzZW1RS3JienlhNFNuWXpyRGlwNDlEY0JaSExsRFZ6bzhkeER2OWFlb2ZkdGFmN1RNSElWQzFwbzFjSllFZkMySnZldTB3aHJZWlVOVndQVmI3cXpqQ03SAbgBQVVfeXFMUEVnRnpkVEFKbEZkdG5PUnRJTnZpUkdEb0ZlenlKa2Myd0dSVExjNEllWVZTY25teGF4YUpEUjFjdWx2eVExbW56QUZMSWFpdTY0dlJhMHBoWGhRV05ocldCSjhkREx5cjBNaEJIbS1hX1dXUzc4aHdpSDQ4anVpdjhzNUlaeEltc3Fkal9MZHBGajN0TmpnMkdUWm4tQXRTUzFiX3BUNDlDUXJEaV9ramJXUjVnT3dXeA?oc=5",
+    "source": "The New Indian Express",
+    "published": "2026-12-11 05:18",
+    "score": 0.273,
     "label": "Positive"
    },
    {
@@ -818,6 +845,24 @@
    },
    {
     "symbol": "MARKET",
+    "title": "Sensex, Nifty open lower amid negative global cues",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObnNTTXVDazh4UXNTNGttQ3R6TDFaRFpzZWEyQlpnUldfS2VZTkZGWnhhZ0NGVkZRM2xoU3cwejYyVi1lbi1naEdrVVNhU3pfX2FuTVQ3LUdlU3UzZG83SHRZWUwwQUhVR2NNRjVYbTdIMk9ncDdJd2JYckZEai1zOTZta0JUUW8?oc=5",
+    "source": "DD India",
+    "published": "2026-12-11 04:26",
+    "score": -0.421,
+    "label": "Negative"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "Indian Stock Market Today: Why Are Sensex and Nifty Falling? 5 Reasons Why Dalal Street Will Remain Under Pressure After Global Market Crash",
+    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNcmpZX2hpTE5nM1JjWW1ybWNDRTl6M092MVFwQmFyMWhuQjVvcUs2bFBJWU5RdTNMZVZjNmNsU3pzdHhmS1VpUlIzc1U2MEtzeVRWbERkeUpFMFVjZGhmeGNUZkFmTlpqYy1OQ2JUYkQ4V2xTeGhHbTZVRTRqSFc4eEJqNUhib1U5bXluUHdoOEpSTVpqSmJOODAwd1VqZmNKYzB6aEtTTGZQZ1lPRmprbEk0NDBZbDZFZy1fRFpybTJmUVBOSXVVTjFsMllNVV9ERXBTWkNrVEpJdHBpdHJMalFXOEZEQk1mSHNNSlNaN0p6UUs4cTRaaHhYWVZXdTI0X0ZCRUtCT1JYTHVZNXNTYjJuU2NtT2VEWmlGU2tKeXQzUdIBqAJBVV95cUxNSGt0T2oyaWNKMzFSSmFmcXdyQzgycE9MV2hVOHFseXlzVGZuQVE5MGN6NlJwNERld0tsLW80OFp4VnpXZ2loUE05ZTV4LUxRSEk1UGlvZDRZNzFRTWMzY2RmUDFLcTZCZkhld0xwUm5qcF9oT3Rrb2NTTTF0bnMwZy1OX2U3UnhsM29CbGdOcERPaG1GWHZXeVppZThJbUU0dUtOQUZnRG02N2RBd1NST3JIT0hIYlBVTlBZZ1hBTWo2NVdsaEc3NmNIdElsNHJEeGVIbTRtY19HQnBMclBCNDlIZ0VjQmRDd20tSHNQel9xMHJTWEpHbE1wcXRSM1Z2VXpya2hlZkt5TnBfalg5NzlKM3BTU1lwcHBKak5mR2w4MUNoY28yNg?oc=5",
+    "source": "Jagran Josh",
+    "published": "2026-12-11 03:58",
+    "score": -0.599,
+    "label": "Negative"
+   },
+   {
+    "symbol": "MARKET",
     "title": "Stock Market Today: Sensex Turns Flat, Nifty Around 25,700; Hindalco, Infosys , HCL Tech Top Drags",
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZU4tOFlHQkNsQXhMdVYtWUlLZHRjOUZyWE1yWHlkSDB4MFJBelc2cWw1ME9Ob01kaTYzVUoyZm5LcFI4R0U2VmUwd1FaZEpIVHB0TXpnMEZXVXhWRjRJWGQ5Nkp3djU5dVBZY0dRRmRZb09xc05DWWRubWJYb0RvS3dCTDhJNzhDZmFnWU12aGVJOVdvalY0blNJM3YzSXpycUNJWWw5aEhOZ1ktS3BtNTFCOXJoTVJUZGQtbDlBUVVVLTJ2R2t2RExPV0JZdTBBMmpyYzlyX3F2VGQ2dWhwNFk3SjZSQTDSAe8BQVVfeXFMTlNDdDZMRXZJa1puVUhZVmtiMVAybl9seXR0NDBoX0k1dUh1R0d0UEpTS0Y0WkhicmtmZkFWd1dRNmJrbUd2V2R1VmxFUlpHejZIdVhjWnd3RnVoTEptTWE4RUlRYTVfeGg0cGYwMzVZSDU4UGNmWUJzT2t3MHpNMXhZcnZMS3VwWEE1cGN5NnJzbEo4NVp6aDB4U3dlVWhzSnlnM1JkUC1QVnhEeHBNbExBaFdBLXp6SUZ5VS00djRSVUN0RGgtNW5XRkhUS29mSnBsNDVwUzRNY1lSN1FvX2hkNm5rQ1lZSWlNRi1ZdVk?oc=5",
     "source": "NDTV Profit",
@@ -854,12 +899,30 @@
    },
    {
     "symbol": "MARKET",
+    "title": "Stock Market Today: Gift Nifty, Tech Stock Rout To Gold Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 11",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRW94cXRQdkVUMnk4OWVjSjNPQjd6dXVzdXRqbmh3ZktKNk45VWE1bkNvTVZETHZzaUswSU1TTHltYTlodTNJeFlwZ1JkT1laVG0tNk9lYjRQQXRGbmtoYWhLbVNyLU5xVXd6R2xpOFQyLXBFa2RidkNNTW1MbmQ5TEQ5Q0pTZ0JDclhmN3E2NXFOWS16d1lQSl9FTWQtbzh3SGVfN3EwOXc4UjM4Q1BPZ1g1RGhnVkN1S2FDa1FFUGdNYktwWjZjTU5vR2tWbEFFVmpiaHVsaDM1TklTdllTUU9ib0VWQnRuQmpNQ3BkckxJbE9oR1NtaDRRc9IBgwJBVV95cUxNNHY4NVFQaDhxMTh0Vl82NkRsZVBKSGJBTW5sV1ZVbWc1a2Yxb3dqb0FyRFh5dGU2Uk83eHZjeVN1bEJ4N3RvQlhFVUg4enhPMzB5OE5BTHZLemdNRHhUTnBPTmlFN0ZSU05LQ0dxZ2xYVXZYQlBJdktaMTR0NWFJcEhDQm5PeWxJWGJUMy1KeUc0UkRtWTRyUHhFbjNGSnlaQ1BxakthWUFBUUpONGVGTVJXbVI1UWd2MDJaamJRQ0piVTc4Nk5fazgxeTZmSDFuQm55LUVXbXNsLVBNbjg3VkdPVV9zMGhYclJaNWFzaDBfWm9KX1FCTmljSzYzR2o2ODVN?oc=5",
+    "source": "NDTV Profit",
+    "published": "2026-12-11 01:24",
+    "score": 0.807,
+    "label": "Positive"
+   },
+   {
+    "symbol": "MARKET",
     "title": "Stock market outlook today, 11 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQU3hrcmtucWw5ai12VVJuMEYtZzhCZDZfT2RrVFgwUUFQdFNaWkdvbFBlMFhvcFhQT05CSXRncEk5cDRxb2k3UU5kRld2QmJzQ2l4UXg3ZE9Ka1NXcG5DSDZ1MEM4MUJqWFliRmxqNDhvUS1CMGtZYzN3WVpqdFRKSzAwUjQtSWN6aE9wVW1SSFlhWXhVYVpHcVd0QktaWjNfLXV5RkpveXBTSTNscGxwdEgxbUNNT3pLVXdLeWlzYVA1Z3pUMmRfSDNiSklBQmlYamo0RDdQVWpObmY5TVR0ZWVjSUhteWhYaHczZ1p5Ynd6N3JqeHFqTmtDVURVZlNqUlI1c28wWmpZd9IBjwJBVV95cUxNSWo1Y1cyTVVVZ043T2JCN0FzZndxU1lyV05hU0dWZHdLTXdjRmZPVi1sU0xvZ2pqRDJ0RkVmWEtIRXdWc1dHb3FldV83bzJQX2RJaXJnSXlrNUxMVmdFWEN5X3VHcTZSVFlCMEx4M015TDFndkV6MUJXMVZvWkdTc3FxXzJWWXk0S0RVb1NTM1N0b3hNcHRhblhaMnNiMEhlbldIZGFGelg4aFpRNDF1R0JVVjFfWDZFZEZ4c0VHWFREZGxRc00xVG40YW5HMmFQbkhlajZCbzNnTjkzQ1lSWFVydXNNRXR5Y1hWa3FSV3BieEEzaGdoUWlNZXFRd0dOeFlsS19LZjlFQThXN3Vv?oc=5",
     "source": "Livemint",
     "published": "2026-12-11 01:09",
     "score": 0.842,
     "label": "Positive"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "Stock Market Today: All You Need To Know Before Going Into Trade On Dec 11",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzFZUEN0U0FOV1FGQnB1ZmVkU0NseERGa1M5RUs0NjZDTWNoY3NYWUZOUmhmLS1GSzByVFVKcnRUczZpQ19CX1pnbVBzMk9obXVPM2RRaElKVWhrVUNkby13SFN5aDVtZUZjajRaX0hTWGRKWVpwQmNTemVsM2VHUm4xNGc4M2FZNG1uZUp0V0NPVWZFc3JHN2xaQ0pXZjhWcGdFekl5eGpRWmdqVFpn0gG3AUFVX3lxTE9RS29VNTB0b004VTI1ck9Ca0V6YUtjMjk1R04wNFdLNnl6ZGNJQ1VKb1NxOWlZU2NOUy1ERjVkMm11WGNNZkVqamNpeFhqeEdJS0hFS2JhemRhb2s4S0lTLWh6WG1LQm1tV2EwVm9teFhQYTAyT2o0emNkdUdpaV9Fek5wRzE0bUtXb3cyb3FXQjA4VGs1VlIwdV81eHZMOHB5ZnpMcWpNbWNCUWVRRDRlMnBHbnNjcw?oc=5",
+    "source": "NDTV Profit",
+    "published": "2026-12-10 23:30",
+    "score": 0.0,
+    "label": "Neutral"
    },
    {
     "symbol": "FCL",
@@ -890,30 +953,12 @@
    },
    {
     "symbol": "MARKET",
-    "title": "Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY0VxbmN4amxXRmxhQ3pXZjZEMERsN3Nsb2hzLWNzd2F5TmlqQnBsMkhtRVJ0MzdPM3J1dmFzMm1wLTl1dC1za2Q4SlVWUjF6NC05RThfN3pYSWxoV1BvLUtQX0xtb1pYbm5UdGR6alBZOEJ6bzU4ZzNYX2VfNE52WEJUbHBZbkNmZXlCWS00WmFZeVpwWC0wNzR2amV6N1JqV0lXTjNKdFlSNnRRWnF5dE1TXzRCbmp4STdabEJUWnBTR0ZqektaWHZJRUVucHFZc0hLenpVb1PSAd8BQVVfeXFMUENJMlk4SGpUWktzNWJoTDVZbFNvdzNpYkZ5OHZnb1phUFB4Q3ltN2FQWWJab1VCREx1ZlQzSWxoUVZUa19KUmM3Mm1xRkN6OEwxYXoteDVZc1p2X1N5cVJndTZpSHNLaHcwblRsaGRGOWdNdGZGYm01ZmxvdFcxOUU0SV9ObXYxZlE3VjBBaDE5emxuVzJuZ1VCSGFCcGpKMXU3ZUpTRC15MGdpeHBnbWRZWVRPN2VWLXZUSmRTMXhIT09SNTlpSy1PUGlwRFNmdk9zaXBjandzdGFaOF9BQQ?oc=5",
-    "source": "The Hindu",
-    "published": "2026-12-10 11:10",
-    "score": 0.361,
-    "label": "Positive"
-   },
-   {
-    "symbol": "MARKET",
     "title": "Sensex Today Plunges 672 Points | Nifty Below 25,750 | 3 Reasons Why Indian Share Market Is Falling",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTnVITkM2b3Nnb3RseEFCdUpya1FEMl96RGpHUjhMZGVSMEFESzRwZjQ1bUpzajV5SFV6aENBdzdyY244RUx4WnA3OG9QNUN4MUdocEZldkludUdUTmRZelRTODVBdGFLcDV4Sm1QU0FXaS00U2pZcXFHVXFzLXZSeEZyRF9aeEVSUFNBSS1kQlZWNUpMSzNOdEMzWkpJemFTaGk4c1JCTU1iU010WHkwNTJOLWMwb0VCOGZBUWxRbm1jcDBSQjNpZmlBZmQwVklNczItQmZCQzI3U0xKMjRzZVZvVmxiQnd3Nk1MTHZn?oc=5",
     "source": "Equitymaster",
     "published": "2026-12-10 10:44",
     "score": -0.34,
     "label": "Negative"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "Stock Market Today: Sensex Ends Lower, Nifty Closes Weak on Expiry Day; SAIL, Mphasis in Focus",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYXpRaUZFLVQ0aUphYmEyODQtcW5Kb3pSd0xnMHR6Nk9DSGt3N1NsZlpNMno2RzRMdUhNVXhfblVZc29SUEhOWHE1RmpZTjFYd1BWRzdsWFh0VUJ2XzZ2aV9FWFRTdUEyMjFNV0NvaUx1SkdaWm96dXhadmNmX2NHano5cG80eHNyTnluUXVMOXNhYXBudmJQMzhxLWRsbi00QUVBS0JveEd3SXZpTUtMaF9kR1lQWTBxa0tKcmRsWUhMNUl5Q0E?oc=5",
-    "source": "APAC Media",
-    "published": "2026-12-10 10:44",
-    "score": -0.178,
-    "label": "Neutral"
    },
    {
     "symbol": "CPPLUS",
@@ -923,15 +968,6 @@
     "published": "2026-12-10 10:29",
     "score": 0.0,
     "label": "Neutral"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "Market wrap, Dec 10: SENSEX declines 673 pts, NIFTY50 ends at 25,719 as IT, metal stocks drag; RIL dips 3%",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSTd4S0xtdVNqYkNwUDBJekoxVlV6M1JueGtSUWxJbTFJVmNIaUFZbThqak13UG91VHA4eGZQMWZfSExoMDJyWHZBcnFQVVJXTFRlSE1rcVJIRnlPcDUwZDRkNUptdVEtWVdYM1c0aDVtTWFjVWRsZ2pnNE9RV2dxOU42M2t4MzJTS01Ca3NiTk9PWW9fcHd2YS1HU1liWGl5VXVnd0NwcGRMdmhFR21LVThwMWZSYmFGZ1pXZDVhWFBwRERxR0hNWDRpcVBZUF9ZenFjSUs2SnNEOVhVWDBDLWs3cFIxQWFoRjVPUmVtUGV0Zw?oc=5",
-    "source": "Upstox",
-    "published": "2026-12-10 10:27",
-    "score": -0.542,
-    "label": "Negative"
    },
    {
     "symbol": "MARKET",
@@ -1061,15 +1097,6 @@
    },
    {
     "symbol": "MARKET",
-    "title": "Stock markets turn negative after initial gains; IT, metal stocks drag",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSEVybk0tNDJpdmxXRzYyTTNzcGVKWl8yUnBjRGp4amI1cE1ZT0hJZzhOeDlUeW9RTjc0MWlVT011UHB6ZWI2RVhrUURUamdsV1JZUTdEMTVPb1lLR0pZX1BXRGJFSkRORjZkOFB0N1c4bUt0Q3NBSjlKMkZ0SmtDVTVER1dwRnZVNU05dFoxdlVzZkNUald2Uzh1R25SWjlKNzJ1S3N1djZqYzdVREUyX3RvNDFxcUhVTVBtUENjaHRodmZQZGRtVEFR0gHQAUFVX3lxTE9Uek5BTmtKS0NLbXA4c0JveW1wRTd3UmJoeTBobjYzWUd0R19PcV91Q2VhdU42MEJ2NG5QdW1lV1RXcFBTNUpEWW1zQ2ZXcFpBVXp0NkNqczRiVWpRTjY1MUp5WGxsMDJQelNuMFpyVG1GZWNWcG02bTVFNHhwYzFLOFpkQ0ZvREdOT2NpTVU3WWdiNG8yVjJERlZSQWRiaEI3OXQ0QzMwUEx4VWhjcHhPZVZTSmtDTVJlbUlZVURaZWdzR3ZnaW0zX1l6UzNYUlk?oc=5",
-    "source": "The Hindu",
-    "published": "2026-12-10 05:36",
-    "score": -0.459,
-    "label": "Negative"
-   },
-   {
-    "symbol": "MARKET",
     "title": "Indian Stocks Turn Negative: IT, Metal Stocks Drag Sensex, Nifty",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZjgxR0JneURRRldnanFyME4tYWRiSDNJRmVJSjgwd3E5R1MwUFBCMzZkbDNqWWpkM2FZMnhXR1JnYVVYV0xCcUdackJuQ181cjBUekEwOE1HaEY3dmRXSnRybk1RLVlkTHRzYXFCcTc2M1dFbEpxOXl1RHZqMlVOV3ZIb21Va2QteWVnSmctTVNTUk1NU0NqenEyNnBvMDh6eGxxY1JlNHBQN0pKWFFrY25OVdIBuAFBVV95cUxQWkZFZXdVVWNGclI4cUF5ZmVHejdvcnl1WFBNSjUzVVVCS25jLXprUHc2b055aUhOQVNjTmtkaEowTXVwdklLbklodjdVaE5mLVl5ZFpJeHRpUWFXeXRxR1JYZXRqajNIZEFBSk9ueTMzUnF4aUZmamVmYTNUdFZmTU5ibnYzRjJpR25wQnBMNGEwYnR3SjBTY0dzOUVpZmVxRGN1NjNHZEM0cTl5V0Ezd0lFV3E1ajZs?oc=5",
     "source": "Rediff MoneyWiz",
@@ -1088,21 +1115,21 @@
    },
    {
     "symbol": "MARKET",
-    "title": "Share Market Today, Dec 10: Sensex Up, Nifty Down at Open",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZlJjdUNIVGtwZEF0UktmWUo1bkFZeU9jMDVnQzhZaTJ5RHFfc1JwQW5KZi0xb0k0bTVHOXBCZWc4THhKVi0zNHlDazQ2cjB6bk4tZE9udnM0eTFXV0ZXN0NrZmhEbG53bTFYcy1QUng4MmlHMGJyQ0IwM1NzUF9aUENNbnc3Xy1zSXVrc0VSUVhwWTFnSjM4YkpLS0o5WXZBYVFOdzNGdkZYR2pkM1NqQjdNZW9UUk04VUR5R1hTeURlUQ?oc=5",
-    "source": "HDFC Sky",
-    "published": "2026-12-10 04:43",
-    "score": 0.402,
-    "label": "Positive"
-   },
-   {
-    "symbol": "MARKET",
     "title": "Sensex settles 700 pts lower, Nifty ends near 25,700: 3 key factors behind market decline",
     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPT1ZmWkhsNDh0WkZFLUVtVklqbXVPWVBpQ2pFYTFNeTZabVhVWDJ1M0pyM0t0RFJ5dzBmTFZoaFJmV0djbHRva0dCMFM0VEl3dFB5UDBEbzY1TTlyZnRLS3Q5aXFUVTAycWNkZDgtYnZoOEkxNmVJYTVKU1ZCTWtTYmdKcjlQUUlveW9PVV82TldTT284a0dwMTN5YV9fM1I4ekZwZlRQREZBNXgtNlBpX1o4UzhwNGV6QmFiV0U0VXJEWlJqTUF5MXZteWcxQ2FlUllEa2MxVjJTeWM4bWtYYTcwWHo0b0FBWHBOWVFrSjFWdmNZcXlsWjhvdDdoM3pjV2JLZktpbWFMb0hVMGE2ZjRkRdIBmAJBVV95cUxNWktUMkdxT2JkZGNXa01lbXd1d1pDY3RxR3A4SkNHZm9xRnFhR0E3Q3h0Q1NyYVFyc1JiYWxwcDcyXzlERFhMT3YwZlVOZlVrQVdZTmVYbEtaa1AwamZ0Y1YtTVFfcTlBaEVhcldzMnd0cWVHQl9QYkNhTlJjbC1UdDMtSC12bXRLMWt0S2t1Y0dEdTQzUDZNS3FOMGlVQzdDTzdnQnRFRWZ1SWpHWFliUldjNElFdTg0NkhDWlVqZF9QOFpvSlI1UUVIbFJkVmpaTXlWYVRvakxYVGp4ZWdUc08zQVZqMFB3cHp5eURLUTR5VnBmUDB1amY3WDN1bXJfNmZGRzRvSm5GV0tPTFhTaGIyRFoxU0x6?oc=5",
     "source": "Moneycontrol.com",
     "published": "2026-12-10 04:43",
     "score": -0.178,
     "label": "Neutral"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "Share Market Today, Dec 10: Sensex Up, Nifty Down at Open",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZlJjdUNIVGtwZEF0UktmWUo1bkFZeU9jMDVnQzhZaTJ5RHFfc1JwQW5KZi0xb0k0bTVHOXBCZWc4THhKVi0zNHlDazQ2cjB6bk4tZE9udnM0eTFXV0ZXN0NrZmhEbG53bTFYcy1QUng4MmlHMGJyQ0IwM1NzUF9aUENNbnc3Xy1zSXVrc0VSUVhwWTFnSjM4YkpLS0o5WXZBYVFOdzNGdkZYR2pkM1NqQjdNZW9UUk04VUR5R1hTeURlUQ?oc=5",
+    "source": "HDFC Sky",
+    "published": "2026-12-10 04:43",
+    "score": 0.402,
+    "label": "Positive"
    },
    {
     "symbol": "MARKET",
@@ -1175,6 +1202,15 @@
     "published": "2026-12-10 02:57",
     "score": 0.796,
     "label": "Positive"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "Indian shares may open marginally lower after Fed rate hike",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNenJkbUc5VUY1aWp3Rk9DdTJodHVQb2RiYUh6dDk3TmxZdElfdGVCVzR1ZEF3aUVWQVZTdk9XSmFXenNLTTlyQllzT3R6S3pKSlJoZTY4YW8tUWtjdDFQZ1RrMlEtdFM1eDNxS1dKMjJ6MmlId1N0UURTdUpMajlibDZEeVQyYTlLektwaU1xMzg2TFV2WVBuTVY4NmU0bjF1WHVWMVFMSnI1VVUteUs3YXFhRVNzQkJMbEhacndWYmhuWlBNdXFhdtIBzgFBVV95cUxOdUdVN2pDVnlUSTRyeG16R2pYV19aQ18tdGNWV29acTQtRGRKZk9nR09HdjJnSE1lajJlTjJlay10QVRiSHhxSnl3cDRYM2gxQW1jWURUSVJ0Q0FsZmNYcmFCTkxjRzhldWFrWFUxVW4yR1NsMWxSN2w4RzhWbEVsS1gyWFBVdVJvVlRUMkxXbFZIVkNwNDRGX2NkamhxWWQ1UEhXSXJ5b3pUQjNVMlhJV1NuWGpBTUZsUUVhX1JHZEFwMWJrSGZjVVdxV3R5QQ?oc=5",
+    "source": "Livemint",
+    "published": "2026-12-10 02:28",
+    "score": -0.13,
+    "label": "Neutral"
    },
    {
     "symbol": "MARKET",
@@ -1292,15 +1328,6 @@
     "published": "2026-12-09 13:23",
     "score": 0.103,
     "label": "Neutral"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmFoUm9GV09IeUZhbmtuM1BMMjFDU0NCaXJkWXMxNDh4TzBGNTloMElnQW5VMTFvekRNano3V3JNN0JmenpzOWxBc3FENkVCUXoyMmtrd3dGOVRTMTdtLU9hN1E0WFlMSUd3b2hPd2tQLWQyN1d1MTVTU05IbFgzSTd4VW4zSWtkd2NybnVtNXMyLTl2Rl9YXzlJNnJSV21UWm93RkdLX2I2djNWQ1NXYzd0M3l3cktuNEt0bzZUMXR6czh1djAtM2FKdG0wbDlWZFZXYWRMZFJXSF9oT3lB0gHmAUFVX3lxTE5fZFJSbXNZX0RFUTlvZFJkRWV4VmlxZTUyY2hSUUI4eUdZcFpzYjhqNmFkdTdPN3M2X0x4NE5YRkpuSzB2X3ZpZm1ZMHlSQnlxSTBHdlV0aFYtY05UYW5MdVBsU0VRUl9zNTF1ODYzZFRJRk1YT3lBOVlaT1RxTnVVVDd6b2Y5Q05yand1LTVVRUZ1dHVEaTRHOHZWZTNRcDJ6ZkkyN2xXR3l5bTIwRzFoVldRYUtwNVNqVXN3WExzdmowVXJZemZZaERnX3hlZDNDYXhxQVFpNkVHM3p4TTVlaEFMWDB3?oc=5",
-    "source": "The Hindu",
-    "published": "2026-12-09 12:39",
-    "score": 0.649,
-    "label": "Positive"
    },
    {
     "symbol": "MARKET",
@@ -1438,15 +1465,6 @@
     "label": "Positive"
    },
    {
-    "symbol": "MARKET",
-    "title": "Stock Market Today: Sensex Jumps; Nifty Settles Above 25,950 Amid Caution Ahead Of US Fed decision",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdGFFVjRqMVhuZWpDVElSN08xLXdDYjBmaHpLQnF0TFc4YV9kRVZpSE8yOFRxbll4a3ZpWkowVkUtRllBSUt5SnFLeWluTFp4ZFZNYUZ3TGFfREtKYlM3UWdWcDhRM3ZzNlRaczdmdDNXU3M2YUtzYnZkLVRhQW5JRjJ1VjI5UzVsek1pUE0tNzhaSkx2Wm9BSEJlLUY3SkVIOEl4Mk5uV2lLX19CRGw1VzZQZGxCZm9jY0toQVVZWHRqd3lWQUgwOHJZWlY3aUJsSjVwZEMyT3JLQmJxaEJTdktB0gHnAUFVX3lxTFBaY2VTcldlejkzMkNtTlRFOEdEdmZFWk1nUmxudkZoOTlnOUdtWXhyWnI0QTVPWXVkSmNxRzE0aGNmaURzZmJkMW1PVmpaT2stV2xBbS1uX0w1ajBkSHBBNEFMMEdKMktVbWNpaF9VeG1hUnZwNVBEUjhSTkRtU0U0dzB0ZWhlTjY2ZHFPQVNYRWk0LTVhLTRmU3A4T3M0QTJYQlpUU2plRUw0NGJjal9KZjFhUjRNczhhYTFYX1B0THhxUUZqWFFmMHJWbGRHQWlsRHZlVXZKbEZ4TmVlM0c0MWZQLXUtRQ?oc=5",
-    "source": "ETV Bharat",
-    "published": "2026-12-09 04:12",
-    "score": 0.691,
-    "label": "Positive"
-   },
-   {
     "symbol": "SYRMA",
     "title": "Syrma SGS Technology - Smallcap multibaggers of 2026: 10 stocks clock gains of up to 220%",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUk4yVWROTThBSXRSdC1SZzdETHdLTXhhVXBqMXVYaXJSWllaUXNuVXdtNVBqZ1JIejdCdlpPOTVEeWJ0RHVKMmV3SzFxc3FTT3owbGtrblpRbGM4cDNWSjBwc0kyWFZXRDFyMFhyVlNmSWRzQTZhSEhkRmNUWTJ0WmoyOGFNNWJJaGNEd1Rpd19zSWtkZ0wtZkFrQWpGWExENHZySlhSMzZJd1dNd29NOVVKOHBsZktHRUlPYnI3X3lnWEJBNmRWY00tYkEweF9YR1dKdk94djJwWE1EQ2pEbmNvd3ltcGVXcTBLbEZB?oc=5",
@@ -1462,24 +1480,6 @@
     "source": "India Today",
     "published": "2026-12-09 03:48",
     "score": 0.67,
-    "label": "Positive"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "Stock Market Today: Sensex, Nifty Eye Positive Opening",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzBUUnQ5Nks0ekl3a0FVOUR2SWJoMG5YTE1zSnJZcV9mZXRFRUtrdnBveTcyUkwxOHFZSW5iTnhjY1hRRHB2dUhOT0FLOUh1MzNyRE1SOGNNTWRWRlVwTTUwT2puMG1iWmN1RnBpNFJGUGVWWk0zMEs4V1ZPektObDBVOTFGeGFnUnRGM2FSamR6aF9EMjI2cUs5dmVpT2hFYmc?oc=5",
-    "source": "HDFC Sky",
-    "published": "2026-12-09 03:28",
-    "score": 0.743,
-    "label": "Positive"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "Pre-Market 09 December 2026: GIFT Nifty Hints at Positive Opening as Fed Policy Outlook and Global Cues Shape Trade",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNelRRcTdUUG9hWTMzSGlmOG9wRTJLaUlhQWp5OXFYY0JPaFpQWW5zVlJsS1NOdVltVkZZN2oxNEdlbDI0TF9lMUF0ZkJndXNLUVFzSDFMdDFDOUItdWVFVlBmUVRPLXZJX2k0YWl2UHhPYWdvR21ZaUxkZDRNamdvWU9UVXBsaklIRS1ibExTQ0Y4ajhaMlo2WE16WV9tSWFnNFFjUm1vUWFRdzg3R2loTG8xNm9KUTU3MkdoVloxdnQ0YXhsbmd2ak5KS3RtTTB4c09BWjVoT2ZiVXJLUFpEdG93QWR1N2dkS25rRmhB?oc=5",
-    "source": "Kotak Neo",
-    "published": "2026-12-09 02:51",
-    "score": 0.873,
     "label": "Positive"
    },
    {
@@ -1601,6 +1601,24 @@
    },
    {
     "symbol": "MARKET",
+    "title": "Sensex, Nifty Rise 3rd Day on Asian Cues, Lower Crude Oil",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQUtsNHFXa0NWN0ZBQVN6WEdVS2g1cGU0Z3djSUhxX1hqWHBWWjBOcTN1UEdMLWdkejV0NjU3ZTJRWUpmOVZJRzhnR01PcDJNUG9DYjdlTWQybnBPRk9QQ09iU3IzcThWblBhSkk0R3RRb0RUNDVBSlEtY0JKNFVPTXBIaEhrc1BUeGViSVptRDg4UjFTNXZQdFpKVzFTVEtlTEpDMGpCbVJkWlnSAbABQVVfeXFMUGR1UVhfN0FGVXJsWjhnUU5aWHJaNUoxc01MM1FTTmFJa1ZkbWFSQmxOd29pNXkwUmVfcE5rTUhSMlpVY2pvel9Nb1l4Q0VrckpCSXhsVjFwWW90NmtSYUh6S3oyMUc3b0RpNV8yOEtwVTl5YUxPbk94TXdETEYyUkR6UFhaWjMtTC0zd0dTb2ZCVjFfZlB6Q0JEZ3lTaGJRd3BWRzhNeE56ZldjYzBBems?oc=5",
+    "source": "Rediff MoneyWiz",
+    "published": "2026-12-08 04:45",
+    "score": -0.421,
+    "label": "Negative"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "Sensex Today Trades Flat | Nifty Above 25,900 | Asian Paints & Titan Company Top Gainers",
+    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPN1BZejF2WDFEdm5iUk83RzZUQ0k3QXFUZEFkNmZYTW9JQks3RUVMcnRmbDlnQjdaTHdCdmN1WW1GX3dmU3ZwLWFXemN3Z2xzTmtPci1EN01NY1RZd0JiQ1JuU0g1TUVSSm54NHoxNHNiV0U1VzYzaE1mMXJXWkV4VG5Hd0lqUHpxV3paS0ZWTWk4b2o4OXFkUXliOEVXUi1iOTVhTThGM25EWG1YRjBRR3k3U29Sdy1fZHkxN2lQMWd5elRRZkQxQUI1NnJVZFNCeWRoclNTOVVuMW9tRjJFTjN0WDlvbWZwT2dwd3BpNS1PTFBqWFRsQW5KeDd4ejlwUlJlMlhQdHo3Ujk2aGdZVUlPalZSeURjRFVnODZUOUNwUzhSQUQ5TWpCdkVXRUtkYWZ6bnUyVXkySFZQQ2hqdHFR?oc=5",
+    "source": "Equitymaster",
+    "published": "2026-12-08 04:36",
+    "score": 0.542,
+    "label": "Positive"
+   },
+   {
+    "symbol": "MARKET",
     "title": "Sensex rises 900 pts from day's low, Nifty reclaims 26,100: Decline in crude oil prices among key...",
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOaWR6RUZ4dWZoMUlQM0xvUjRyZ0RKYi1HN2dzdUlkdjNKU3RMREoxZWxfZXF4MkNWSEQzMlVwOVJIMWNCUkNMWHJxMmk0QmM5dzl1Q3NCdVo1V1FvOHdsbWQtQnFyYlVMTWhIbHQ5NG9EOG1fbjJyd0x0Rk1SX0d2cmFsZDI0OTNHdG8xSUE3R1FrT2M4ZGVqNkpfWmpScXBxZm5TYXRPeFlWajdIemExeDZjcFhRUC1fM0h3YXNoLWtUOWNLeHZnOWplNHV0dVpjOE94RWExcmk2NDNRWDY2RXhONlROM1ZuODl0TVV3UFI4bDZRZzhiSmJ3Q0t3QmEzdFdCREN2a0xmam11aVHSAZMCQVVfeXFMTWRNNnFfdzM1RlBxdkwyTGUyVWVjU3N0ZHg3aXU0eTNwTVdLYUNtY1RMYzBJcVFHSHMwT0kwRGVLZXI2RUxsNUljSHMzNWs4RDItd2ZTN0FieEhQSFVpckQwTFhOektwZUNMMDc3RE5NTEdReGprUG1pMHNvYU0zd2RuUTkybWJuQlNVZUloZ0NQbTA4UUVtdzZWMUR6M3BUeVB6ZENXZXg4aWdueUIzakFZUjVVU1ZjTEdIX0hQZVFMNzhCZ1o5bTA0ZEJEc3hqZmlDRlFqb1NuRHVHSW1qVnVLSkJhSHlnakZXdnMwczhKZGdfRHN3ejlCdnp5NUgtTlo0b1dyNXdhbDUwREdJSWNiSE0?oc=5",
     "source": "Moneycontrol.com",
@@ -1628,11 +1646,29 @@
    },
    {
     "symbol": "MARKET",
+    "title": "Sensex opens flat, Nifty 50 sees decline as markets await key Fed decision | Business News",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTUtuQ0VmRHlQZWtLT2kyRjFSeFlSc2ZEeTJ5Wk4tbEg5Z1VwRXVFMHZLbHVWX1ZFUlY2ekJZQl9nTWVWNF9uZ1RtWkZKbzlaTzJWOC1xSzBrenBUcVpmSnJ6bS1fZTVJbzJwYWJHbjdPN1NfX216MTFoZENQWXB1VDB1TC1tZUIwd3E2R2hDVWlMQjc1VS1EQTVHMzVEb0xJcmh1Z2NQdEJPbWpFT2l3T0VfVE9HVGtWSVA3bVBpWFV2bWdQSHFiN1A4MjFvZ0V0X1V5WnhIbVNMUkxTVjFlM3hRSEx2c2tWZFY4VDBpSnZfTTZTZ0xhUdIB_gFBVV95cUxPbFR6VFpTX1ZnVWZwZXEweHpjUGt1MF93MGVWdlRicmhCMlZFM0xhc3ZUQ1RCWGpobjJvTjhSNVZnQWdfY1ltSXpkRWlOVGk5TWg4TjJTVVpCc3dwTk1CLXV0TnlNSjFYTkJXREcxLVNuMjJlRzU4c2hUc2cxSWY5N0VIWGxWM09EMHktZ2JFbURxWHh4dUw3b3JBaTNvdVZCU1d2ZmhydHhuTWp2WExfTVdqczBPYW9mYTMxRVd0djRqWlNRSHV3MGVRbldMc2p1UU50MEo1WUxjakVvZkkxVldXX0VzMThiZ09QSmFKVW93R2g5bks3Z2NJUmJEQQ?oc=5",
+    "source": "Hindustan Times",
+    "published": "2026-12-08 03:51",
+    "score": 0.128,
+    "label": "Neutral"
+   },
+   {
+    "symbol": "MARKET",
     "title": "Stock Market Today: Sensex, Nifty Rise at Pre-Open",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcnpIaUNIbURTeXMyc2YwaTZqNFRaNEZGenRDQ2RXNVFnaDdFbWlCekdwd1U3UXNkNW9lZjkySGJFWV9EOXU0UENYbmhCTGRyZzNEZzQtaHNwY0NWUUZZdF9Cak1Ec1dVSnM1XzdBWmlRd2JvRnBTcF9sZFR1aWcwTEVQaDhhVWNhRzBzdGNQR0ptb00wTTVZN25TcUJuUDNOUGJudVVEamxpLVdGRVRwQ3B1OVM4ZHRxbndZaVVUUVhoX0Uy?oc=5",
     "source": "HDFC Sky",
     "published": "2026-12-08 03:47",
     "score": 0.402,
+    "label": "Positive"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "Stock Market Today: Gift Nifty, Bitcoin Prices To Crude Oil; Five Key Factors That May Drive Sensex, Nifty 50 On December 8",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeGJKaktMLTFCVmxRdnI4c0dSOFlibDBaQnFpR202R1RNRlRsV0V0dU54MGU4QVU1ZGh3Z3cxV0tTMHdrdGVJbTd5R0tLc2RiSkItOEhCazVuMGdueTVLbVVFOWtmUklZbEZKdXVYY2NzMGUzQ0hIODBmRTZQQzFPbm9ud0t6SmluakVoYVozN1RIc203Ti1tQjBjM0dtbjFBREZja2dleGlZeGV4dUNJNXF0RS1jTVg3TEFpSTJ0X0I0Z0h6S1JIMkcwOTBOcjVRTWExVGkyaFNLMWw5dFhnRVJ0NFZMcWRNRGstenF3WkZsczg0WWfSAf4BQVVfeXFMUHdrTmNSQXJIbTRrUzI1SjZtYzhlOS1NNzBDU2M0ZmFzSXhNbmpxc1RjNnpYdUwycXVnbzVweUlHRjlwcWNaRzA0eUFuYWRLQ1gzSkd3WE52d3ZFYmVXNmxGZ2hUZ3I0UEdvdU92eE4yaU9ycjE2RllWMTYza2NDSXVxZTJqSjNmeHNtZWc1bmlHamVjS0ZreXBDdFVsWEpLcHRwY09hLTBickVXdzhMcVdZSEpQM0pLQlZONVRVZ0JCRTQwRjc2QzVnWllrc19UVmNMRjVRWVp4QlJIU2ZiSWlWZHY0YWNBUy1GUjY3TUNXXzJGWHVHTk81S3BMaVE?oc=5",
+    "source": "NDTV Profit",
+    "published": "2026-12-08 01:23",
+    "score": 0.557,
     "label": "Positive"
    },
    {
@@ -1705,6 +1741,15 @@
     "source": "The Week",
     "published": "2026-12-07 10:45",
     "score": 0.765,
+    "label": "Positive"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "Sensex Today Rallies 681 Points | Nifty Above 25,900 | Delta Corp Up 10%",
+    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQN3ZtOUtaTTlGQVlxQkJhVFFuSXcyb21DQWZzZDJMUThzeDRVd19QQ0duV0NOWlY0WGFuaG9USmNGamljOEIwLUpIdWlJWHVkNjltZ0loa3F3VjVoVkNZb1BwRmFSLWJqVjMwMG5OSEZPWjlaMHpUM2piTmFjSU80N2hxTk9iWDhZOEdlOVpaRHhWZkVCLTZ1czFmNGJkRzRxWTNRUk42Mjgzb0NUZTdTd2tEZ0hZR1k4MkZkSHl6ekJLdkJRWVFkYVdPRHYycjRYSEMxVjF5TW1TandfcUR5cVQ3WjV5ei1lOUhzNXZvckZ4dlpkX0JmZldVWFI5MWdaa3RMeGIxbXRzVzFya01LY2MzR0R5cFNyZ3Zkb2t4QnlKcjJLaFJ2cFhJeng?oc=5",
+    "source": "Equitymaster",
+    "published": "2026-12-07 10:42",
+    "score": 0.691,
     "label": "Positive"
    },
    {
@@ -1835,15 +1880,6 @@
    },
    {
     "symbol": "MARKET",
-    "title": "Stock to watch: Coal India, Sun Pharma, Zydus Lifesciences, SpiceJet",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0RYVE1VaDR5eGxPd2hCaWstYUFaaEE2emlNWUV6RVZyVV96Mm8ybEFWdnZqVm9nTGhNQnBiOUpiemFtX21QdUd4c3ZvdUUtN1N3YWhYRUt4VGs0U2s0OUM3RFYtMTBxZUVIc0NVbzdhMnl3c2E5RDMySEFYYm82X0EtaDd1cWxlaFZHbWJLVW5mUWRPVEU3RnRaaGpRSF9TVDdYeGVkb0tFWTBQTVBtMzQ5RGhhTEpUQ0NwQVZpWFdKWjQyeDVXUGJLMNIB0AFBVV95cUxQVUl0djUyRkZIcTBnZUtHNGJqVVdPR0hkaHMzMEdoQm10RHdmNkhKR0R2S0plYUtWQzBJRFN3UUR0YzdwR0hrczNaQk5GcFdzcjZMWmlmZUZROXBiWjhIcVRRWlk3RFFPQXdldTUwUkdGaWtaYlY3aVVMeHR6YUYyX004SWxWSXlZY2hXQVk5VUs3M2pkQzFWSVp6N3ZnLWIwb0lPRU1zMUNCLU9BT2FyMVZvbUxIaDBFM0dLcWJ5by1ULVdTOUJoc0ZNS09mMkFV?oc=5",
-    "source": "Business Standard",
-    "published": "2026-12-07 02:51",
-    "score": 0.0,
-    "label": "Neutral"
-   },
-   {
-    "symbol": "MARKET",
     "title": "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUGVTNEVVOVhxZGlBODY4OGpSVHBQYjkwSlNOVVZRaDlYZWU2ODlGMkRwb0dqT201c1FzeVFTZi1VNXNOMUpWY05fT1g3Yy1RWnpMdjVtNzQ2NXV4RUlUQUprN3RuSlVQREZ2ei1mVHdXVXJGN2xoWUNwYmN2SkRTNTFwbEtyV3pQTGtUaUxETDkwUlhhS2JrY3ZoX0NtcDFKUkt4MTUzNTFFLVhscEVKeTZaNFVKVkhMQ09tdHRWLXF2SXNUNXp5WXVDRV9Xd3JvWmIwYXNmblRnTmRjc0paNlN1UUpZTFNFUFFLS0xTWXZ6ajZQM1VsMnpiQnlwbUhfQXpTY0h0VUN1YTZH0gGSAkFVX3lxTE9ORUtwdnhVUUtQSmRHNmlqSmtJVTdNSHdUNzRDekVMbEZVaXdWbWhKTm9OQl9UUFM3SmV4VUI3anBlbnlyMFdISThSUHdMWWEwNVVlZkNwNEIzUkpjXzJuRUpZNlNmU1pfSUJQcmZDbVZFN0NHYVY4cTVMdTA3VkFGTmp6UVBNN243bHZxd29TdFFoa28wU3MwZGVuUFhza0lLUVVTdEZDcUhYRTAtT3g0UFhlYjdnekJ0YmlZTUduM3l5MWQwY0dncDhYc0tidjQ4X3c2bHh0MTB6eWJGU0lFNF8ybGZ5MUxvT3JFbjRETnR3aTZqSTM0cG1mOG9mTzhsVkVNc0xtSDhpZ2pTZ1FmTVE?oc=5",
     "source": "Livemint",
@@ -1879,6 +1915,15 @@
     "label": "Positive"
    },
    {
+    "symbol": "ACUTAAS",
+    "title": "Acutaas Chemicals (NSEI:ACUTAAS) Stock Forecast & Analyst Predictions",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0lER28yVjNQOVkyelA5TkJCU1ZraTh5Z2w5NHJ1YmFENkpZWURCNWJiTktqTGtpZWtQOHNoYi1WX3B4LXliTlJqMGZwUGxJYWdTR2dOSXFKbUo2OG03ZnQ1SWlUa0ItU0VvTDl0QS1NQWE5cEZ2ZnVUMWtVYzM4azJiYkFGWjlzVDZ3bEtVY3lPc2lYVjRGcnB5QjFDNnlo?oc=5",
+    "source": "Simply Wall St",
+    "published": "2026-12-06 08:00",
+    "score": 0.0,
+    "label": "Neutral"
+   },
+   {
     "symbol": "AEROFLEX",
     "title": "NIRMITEE ROBOTICS INDIA Stock/Share price , NSE/BSE Forecast News and Live Quotes",
     "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPZlBTa1E1VkpYcEIySU15czdndFc3ZnpyYWNyRzByNFRpOFFOcnNqRGFiU3BWaGw5SURFbEFGeDRaODRTTWhxVEFSN1lXZjNOdnhMemN6Zk1OcDhwdThWaEpBdjAwMTVnb3JCUGRYYlZfTXdGRGVETUpyRS0tWm83OFNyeGZpVXFtQl9rdl9Bc2o3NFBaRkNPMzhYaXF2YVkwOW9TVXNYb2VGRlA4angxa3RtZmc4bWpSN1hzZWRLMXliS1F2cXNjV2NJclcyOHFmUFFPMW9CeXZNSWhBQjAzZkRqYWduLTFIaXZ5WWFEM0ZRa3g5anN4Uy1wX1NHM0FSLU4xWVRXTExHZWdTM09BVzFCYjZEcjJqUjI2dmVWRkxKYXNNUG5pZVg5MjRvVTNnU1dnSVE2alQyX1h2RDcxSmhpS0VnYkZpbmtZMGQ1bw?oc=5",
@@ -1903,15 +1948,6 @@
     "source": "Equitymaster",
     "published": "2026-12-06 00:30",
     "score": 0.44,
-    "label": "Positive"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOG8xVTVENlF3eEZYdFBpdnhBWnhkYWVmTFJGNEtMY1ItZlJzcmZrbFEwcWJoVTB1SzhEWHBnVUMwUFh0TE42ZDBGREt4WDd0VmttNWRlRDBJUmo3OHNFM3NBdFBWSXZSNndVeGRCcFh3WHlwSnl3cF9KWUVuRVpqX2FzaS1xcDU5bVZSaTVza0JvLUdHUUFnUUx0SjJrUW5kTFJzRDk5ZHd0OVNZZVJpaVJKSGdPMHA1Z205S2EyUlpWOXdPMl9aVEI3cUdCY2R6eGo5RjU0REQtMm1NdzhnemcyclRsUWxpZVgxSDlIWl8tWnI3SElKVGNWOWNiT3c20gGGAkFVX3lxTE1YSE5DNGhJMVhLVnZuNEdEOXJocm8wcVVCMHZYaWx2UHFxQkVXLWE3TWNjSmo0dm5oOGFmWFJQQzNOV1gzTHpKcWJCVFlKaDVaakZmcWdnR1FMd1hnaXlWb3lyZGVHVlM2OGg3cHd4cnZuZFRhLVJvRGYwcDVUUHNBTW5XcGpMcDJmN3NwNlp5bGlVWmtJb3luQTN2ZVFmTzlOMXBGTU15bXkzVTV4V19pVFc1QzZUZlIwV3dqWkpyRnlhTDVtN3lFNzRrVjlUd01Iekw2YVQ0bHRtbHl1c3Y4M0g3S2o4dEFfX0R5ak5WMndqMDNDTkRmY19QZDQ3V2pZbmJMeWc?oc=5",
-    "source": "The Times of India",
-    "published": "2026-12-05 14:18",
-    "score": 0.807,
     "label": "Positive"
    },
    {
@@ -1969,15 +2005,6 @@
     "label": "Negative"
    },
    {
-    "symbol": "MARKET",
-    "title": "Sensex ends 429 points higher, Nifty nears 25,700; banking stocks lead rally",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTmFkSjFYcURtZTlOekM0bzJQdFp6M0wzb1h4TmlTTnpOTGVicVotaW1Ca1VtRFMzVnFrano4QXlYUnRiemdPcFFzMDlKMC1kTWFzWnV4dEU3c1lUU3VpRVNrSWhib0ttR180RGZzQ2RVYUlKekd6VzNNQTNwY1ZKVklhck1rcXRhbHRSMllURkpFb2NrZWI1c3hlQ0pmTERsa1RQN05fZXBPSFczYlIxVmV0NGpSb3J1QlgyNW5RZnB4M0lyREYwLTJKazBvNVlaRHVTM2dfalhETzBTbDk2NVk1YVNSc2tHekgtanY3TEY2bzDSAfgBQVVfeXFMT0tQV21oeWltU3lPNUJLajBFWlVvREd2MWRwb0M0U3I0d3FiaW1mVnJkUFJiX3ZOZW1sYmhUQWlEVWZkQ1ZVLWVtMFFpTU5PdERzWUtvRjZoNW9wX2VCUFg2bnFnRnFuNFdFY2RMSXNVb254bm8tSjU4akJSZk0wNlZnWXkxMjhmbW1FOHpfMXdEeWxUc3ZybzJFeHBCaThFc0xCajRtX2N6cEVDemtQQUstc2d4SFZqcUJSaHhhLUpzV1c1S2xqaFFpN2pNakFOZG51RHNrcTk1ODVJUlctMHQxZVBzRnVEMVRNNHF5d19fck91cFZMQ1c?oc=5",
-    "source": "India Today",
-    "published": "2026-12-04 10:03",
-    "score": 0.691,
-    "label": "Positive"
-   },
-   {
     "symbol": "SBC",
     "title": "SBC Exports Ltd. Share Price Today - SBC Exports Ltd. Stock Price Live NSE/BSE",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fT1FRUVc4dV9zLUlyczBUWGk5QVpuUHBrVjJncGNfSWxWMmd2aWtNWDZnR011b3Nfb2JWMjNuQ3M3eXp2V0dfSVZ2czRtOGNQVUZxV3NfZEp1bWNGZjY3eTNQMkVnQlMxM3BDcWFEMU5aUVRCbmZhQkZBbmY?oc=5",
@@ -2021,21 +2048,12 @@
     "published": "2026-12-04 08:00",
     "score": 0.0,
     "label": "Neutral"
-   },
-   {
-    "symbol": "SBC",
-    "title": "20 Best Stocks Under 50 Rs In India December 2026 For High Returns",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92U3Fjd2lHOGFGOGZCWE1YTDJpVmo0TktIVk5LUkx5NkE2R3B5M0Y5VjBmZWRYS25aNjB3SlhWMVFVUVNrRVZQX3YzM2FiOHg4b0FhN3kwY1dkejdFWWtFd0dNNlEtRVh4TjNLQnVzRFJWa1ZO?oc=5",
-    "source": "Samco",
-    "published": "2026-12-04 06:52",
-    "score": 0.718,
-    "label": "Positive"
    }
   ],
   "errors": []
  },
  "created": "2026-12-02T12:50:34",
- "last_updated": "2026-12-11T06:04:35",
+ "last_updated": "2026-12-11T07:18:13",
  "corp_actions": [],
  "fundamentals": {
   "AEROFLEX": {
@@ -2151,7 +2169,7 @@
  },
  "research": {
   "method": "auto",
-  "generated": "2026-12-11 06:04",
+  "generated": "2026-12-11 07:18",
   "title": "Stock by stock (auto-generated)",
   "stocks": {
    "AEROFLEX": {
@@ -2194,7 +2212,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOODZCdjFGMEQ0TWxaTjBtODZkRGdfWEVWUEdaelBBdno4VTMxM2w4OFF5aTM0alFmakxWME9vUWNrM1FiNEpldTV6amI0dUFURkdfRnpEdDFXalNVYUJQMTB2b0xCQWRXVTZHb3I3SHdPamxKcWxLdkxPNkl0cXFTLWhuNjY3WWFEQUZiTWJTWTJ3anVkRTZJdFlOWkxQclI5V3JHSWZNM29McXhZ?oc=5"
      },
      {
-      "text": "Since entry: -5.42% (Day 8).",
+      "text": "Since entry: -5.07% (Day 8).",
       "kind": "risk",
       "source": "SwingScope data",
       "url": ""
@@ -2205,7 +2223,7 @@
     "symbol": "SANSERA",
     "name": "SANSERA ENGINEERING LTD",
     "view": "Bullish",
-    "view_score": 1.17,
+    "view_score": 1.22,
     "tone": "bull",
     "summary": "Close is only -0.0% below its 12-month high \u2014 relative strength near highs.",
     "why": "Near highs, broker call",
@@ -2223,13 +2241,13 @@
       "url": ""
      },
      {
-      "text": "[Broker call] Auto stocks outperform; Eicher Motors hits new; Tata Motors PV, M&M gain 2%",
+      "text": "[Broker call] Auto stocks outperform; Eicher Motors hits new high; TaMo PV, M&M gain 2%",
       "kind": "catalyst",
       "source": "Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXNRT0VRaGZ0UXFVZjlJc1VNT0p2VWJBNTV4TU15b2ZhQXowcXAxYjI3STc5S0JnMG9ULTdYTVdCQUk5eXVYQ2JPWW5RSUFnV1M4MzhkUlR3aHV5T2FqYWNBWktTQjREdll6Vl9GbmU2X0lzQWloZ0RxN3JuWXZobkltMi1FQXVMaVlPY1dXdEJWUjlacGlTaXdhUXAxLTVsXzVPQ056WnFkWThQMHB2OVVuYy10eXRZX0kxbnZ2azZXdEVUazRFVExJNWoxUUFKLXNvVtIB2gFBVV95cUxNTF9IRE5rZ1J3UFNPanY2VVREd0t6WmFCSllvcm9fNnY1MzNiLXpLQVRCN3RhYUdBV0J2a3JfeklDaWZwMFRqV2pvQzE5OE5SQnFjcFVpcktETS1JOXc1N2tYLXdLVWhXME9qNThQc3czZVlmNkltRktLbjlLeDB2RmpqUFZiemNRcUFLeGZQYndNRFcwc3VFR3E1NnNYWU5Mb3VvSkZqeW53bFhvNHRxQVRrMzh4a3M5MkN1alpya3I0S0FObXVmMUd1clNpQndHZnR1RldfU3VSQQ?oc=5"
      },
      {
-      "text": "Since entry: +8.51% (Day 8).",
+      "text": "Since entry: +8.92% (Day 8).",
       "kind": "catalyst",
       "source": "SwingScope data",
       "url": ""
@@ -2240,7 +2258,7 @@
     "symbol": "SBC",
     "name": "SBC EXPORTS LIMITED",
     "view": "Bullish",
-    "view_score": 1.73,
+    "view_score": 1.3,
     "tone": "bull",
     "summary": "Close is only -0.0% below its 12-month high \u2014 relative strength near highs.",
     "why": "Near highs, accelerating momentum",
@@ -2264,7 +2282,7 @@
       "url": ""
      },
      {
-      "text": "Since entry: +4.38% (Day 8).",
+      "text": "Since entry: +4.65% (Day 8).",
       "kind": "catalyst",
       "source": "SwingScope data",
       "url": ""
@@ -2305,7 +2323,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUFBzNXJVX2MyS1ZuS2hSc2IxMnUxM1Vxb3N0UFdpYlNCTXVTR0R2SjJmdk1VVnppdnNWQUlBMzN4aWJBUENCTC1FU0d0eUE1OGtCWXVWeEFad0J3V0FRa1Z3V1Z3dzg0WDNZUjhLVG51SUlUbjhWY2dhdDh2dnA1bF9lZlkyczBkS1E4Uld6dHh6djd0cEV0QXlFWnY5Q1V6c3Nwa0NTZUM5VlF5RFY4N1UwcWJNWUp2NVdVTWZoUU9GWVk2eFRzeXlXdGNwZGVlc0cw?oc=5"
      },
      {
-      "text": "Since entry: +0.96% (Day 8).",
+      "text": "Since entry: +1.60% (Day 8).",
       "kind": "catalyst",
       "source": "SwingScope data",
       "url": ""
@@ -2316,7 +2334,7 @@
     "symbol": "ACUTAAS",
     "name": "ACUTAAS CHEMICALS LIMITED",
     "view": "Bullish",
-    "view_score": 1.61,
+    "view_score": 1.57,
     "tone": "bull",
     "summary": "Close is only -0.0% below its 12-month high \u2014 relative strength near highs.",
     "why": "Near highs, strong earnings growth",
@@ -2340,7 +2358,7 @@
       "url": ""
      },
      {
-      "text": "Since entry: +3.81% (Day 8).",
+      "text": "Since entry: +3.16% (Day 8).",
       "kind": "catalyst",
       "source": "SwingScope data",
       "url": ""
@@ -2434,7 +2452,7 @@
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYVB5LTRrNHYweHFUSXRVSFBNbkROZ2pYRlEwUnRYcGExR0l3cFZhdnRJV2tHWERENll2ZDFfVGdGczU5cDRGSmszSllnN1NINlU1WnhjYkNKQ1dPMEIyRTNCVzBFM2dEdDNOdmxrY3pXTUloSE9fU2RxRG1LdjRNY0RsMHpjUTVCbUhZa2d2aXktUVAwX0tWTUFvcFNfRW5CU09TcGRoX1RxNE5NRmxCVjdXbEN3ZC1hZWkzSGFEQmROUTZoQzhnN2xEcnJRRV9TYk0xWWRLbkJiRGRDQzQ1el9odTJsRlJPTWsyX2pKQmdtcWFHWlBv?oc=5"
      },
      {
-      "text": "Since entry: -2.15% (Day 8).",
+      "text": "Since entry: -2.13% (Day 8).",
       "kind": "risk",
       "source": "SwingScope data",
       "url": ""
@@ -2475,7 +2493,7 @@
       "url": ""
      },
      {
-      "text": "Since entry: -0.93% (Day 8).",
+      "text": "Since entry: -0.96% (Day 8).",
       "kind": "risk",
       "source": "SwingScope data",
       "url": ""
@@ -2516,7 +2534,7 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaVhpZURPV3c5bDZDWG1FRnJPa1dFM3I2SW13c0dkeTVwQzVhRHdwZHoweE00Nl9iX01uZHRoNzJZaHBleU9iM1hoRDQ4TWVoT2J2dU5FcUxYN0EweElyY1ZYdXNyM3VXczI1S3l5SXIxRDhxQmF5Q1BnSWhmTjIyZEgxc3JteDBYTnZoVmhUZGYxQTRaTzNaeGFMOGFZczlmM3JHdXN6ZkdvLW10V3Jub0xFWllPUzNrbEp6OGpQY0pXbVpnc2fSAcwBQVVfeXFMUFRSNXlOWVRvRThkZ2otNFpfbmRFZ21TTmZoZzU3ODhxVFo2eFFyNTR4blZYRTA2dW95NmlmYm9wcVJiOUVDdjdhQXBFZ3pJdG9CRzh1TGpGbDkzV1g5ejJ5YmVsbFhIVmhhdXl5SzZBbmtza1ZTSDZWLXM5N3Vlc3l1MmFnWmFDT3doVnMyQ0tEeTVoUXlrcURPR3N3TXJmblgtREw0c0laRHNKeUNjZDNYNHMtNFlGTWMzbkQtMkxXWUxNN3hJc3gxcjJi?oc=5"
      },
      {
-      "text": "Since entry: +0.77% (Day 8).",
+      "text": "Since entry: +0.84% (Day 8).",
       "kind": "catalyst",
       "source": "SwingScope data",
       "url": ""
@@ -2563,7 +2581,7 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbHluME0yNjA4TnpUVmZEdlNaX0VLZ0VsSExranJ1U3FoTXNnYmlRRk5KNWxIMDJ4SGdRem4tcENnODhNWUJibU15NEt5aU13LWFRR01HaXlfUTEtOVN5NDhVcWVPU0tFUzE1cnNpXzZyV1o5V0E1NjdzN2FZV3NXSmthSW9fajBRWTdGcjJCanJZUkV6d0xOREItSFphZjdVdUxlY3BnQlpXZTM5ZjBWbWlpY2wxZ1hadHFUNndPWkFfYmR0MURYM1RfcE84azlENFdQOHhmQjdFbnQzR2VaOVdacljSAeQBQVVfeXFMUGx5bjBNMjYwOE56VFZmRHZTWl9FS2dFbEhMa2pydVNxaE1zZ2JpUUZOSjVsSDAyeEhnUXpuLXBDZzg4TVlCYm1NeTRLeWlNdy1hUUdNR2l5X1ExLTlTeTQ4VXFlT1NLRVMxNXJzaV82cldaOVdBNTY3czdhWVdzV0prYUlvX2owUVk3RnIyQmpyWVJFendMTkRCLUhaYWY3VXVMZWNwZ0JaV2UzOWYwVm1paWNsMWdYWnRxVDZ3T1pBX2JkdDFEWDNUX3BPOGs5RDRXUDh4ZkI3RW50M0dlWjlXWnJY?oc=5"
      },
      {
-      "text": "Since entry: -6.10% (Day 8).",
+      "text": "Since entry: -5.07% (Day 8).",
       "kind": "risk",
       "source": "SwingScope data",
       "url": ""
@@ -2572,10 +2590,10 @@
    }
   },
   "shortlist": [
-   "SBC",
    "LAURUSLABS",
    "ACUTAAS",
    "CPPLUS",
+   "SBC",
    "SANSERA",
    "SYRMA",
    "AEROFLEX",
