@@ -1254,7 +1254,7 @@
  },
  "entry_override": {},
  "news": {
-  "fetched": "2026-12-25 18:55",
+  "fetched": "2026-12-25 20:06",
   "days": 7,
   "items": [
    {
@@ -1262,18 +1262,9 @@
     "title": "Is Stock Market Open Today? BSE, NSE Closed on Christmas, 25 December; Check When Trading Will Resume",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPeHdsQU9tblZ4WTBITkZyZW5zdkhvbTJLRzdpcENuVXUzUTV4MU9rN0p3ZE54bTVRZFBOa0VWV1huZ2NRUl80ak9reThxdEc0UWRfODFCQVQ2cnRjVGtzUUdMd2liRVFUMjZ4YnZLZF84M0k?oc=5",
     "source": "Kotak Neo",
-    "published": "2026-12-25 16:14",
+    "published": "2026-12-25 17:33",
     "score": 0.0,
     "label": "Neutral"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-    "source": "Kotak Neo",
-    "published": "2026-12-25 10:53",
-    "score": -0.34,
-    "label": "Negative"
    },
    {
     "symbol": "SBC",
@@ -1292,6 +1283,15 @@
     "published": "2026-12-25 06:23",
     "score": 0.0,
     "label": "Neutral"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
+    "source": "DD News",
+    "published": "2026-12-25 05:21",
+    "score": -0.382,
+    "label": "Negative"
    },
    {
     "symbol": "MARKET",
@@ -1412,21 +1412,21 @@
    },
    {
     "symbol": "MARKET",
+    "title": "Sensex ends in red on selling in IT stocks, rising crude oil prices",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1ZIdnduLTVjOTh5TW1ST3BPSnpuVUtDUU5qNTFYSmttUXRXaDE1MzJnRFZlZ0hZV2tLTzNoMW0wYWZKX25zdFozX005Skg2ejAzdlFjbUo0REJfY3AtRUdUWWM3b0FEMGw3LTJkSW9yU0kzU09NTnNVbjg3ekUtRkx3MUxMSzN2bXpXNGoyaDJDOTA4Slow?oc=5",
+    "source": "DD News",
+    "published": "2026-12-24 19:14",
+    "score": -0.572,
+    "label": "Negative"
+   },
+   {
+    "symbol": "MARKET",
     "title": "Sensex jumps 1,502 points, Nifty surges to 25,819 on foreign fund inflows, lower crude oil",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmtmOU9XenIta2tRbTRFci0xcnB6UmVNSGJfQlczNFdsaFJEenYwaURWMV9ILUdTLUhESFp5ZHYwYlNvbS0tRkljTUt4ZWlwSzF4RnFCcTlheHZSRXg1WFUyWlhueTE5eXJrSEgtOXY5NkdkenI3YXZlc2hUM0h4N1p5cEVLSXZERkRQN2ZvUTg0YkNwN3pRZXItdS1TaTFOWFU2VzFXVTR3Q3FqUWxpWW5R?oc=5",
     "source": "DD News",
     "published": "2026-12-24 18:51",
     "score": 0.527,
     "label": "Positive"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-    "source": "DD News",
-    "published": "2026-12-24 18:48",
-    "score": -0.382,
-    "label": "Negative"
    },
    {
     "symbol": "MARKET",
@@ -1619,15 +1619,6 @@
    },
    {
     "symbol": "AEROFLEX",
-    "title": "AEROFLEX INDUSTRIES LTD Share Price",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBha0hsSGJVRlJTaUd3OGkxdXEyMk5uZzA3QWlFS2twanVvZzZoVnZUUzlpOVo2dll5Z251ajFhU05sT2lhUGViMkRtWmx1aEtDLVNCM3NyaTlGTVk3amctYk96QXJMX0VheVpVcGZfRQ?oc=5",
-    "source": "Upstox",
-    "published": "2026-12-24 08:43",
-    "score": 0.0,
-    "label": "Neutral"
-   },
-   {
-    "symbol": "AEROFLEX",
     "title": "Bosch share price slips 11% on huge volume after 34% rally in one month",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNanUyUmgzcmJDQTN1MlRhNG9KLWp6SHA1UlFCMXBYV1BlNklaUnIyamQ3ZkQ3NzVuc1FJSnEwQVlGeEYyUnZYRXdIb0JuQVBISXRhREJ5MmZaM0UzSEhJeVpwRlVMRDh4bHg4VjNZZXhSVWI1TW1rNlhNR3lBbHBja1hTc0QwbjRfZkNuSmxxRXdnT1kzVTF3aUJncjdkUkRFUXMtN0ZDVWpaNVQxS2JfOUp0eVR3MnRSdmdxa1B2a1FZLURWbUJqZTBLS3BvTlJIRFJ0a0ZB0gHbAUFVX3lxTE5ieDdFNGdFY180ZzhFWS1iTmRrNXVSVUlWWEJJRHpHTHZjMHFLaFo3bHIwR2FkSmF2OHYxNklYZkV3ZHd3R0Yzc1lRMGIySkdwNzh2czJwbmJjSVpVWHR3R284ZHJ3WEZLUnhvNGRZRG9EQ1VFQ2FXUzNTQ2dqRXRUNXV1Sm5USTJtUlRzMEpQeVR4SGNqbHpWcmRNeEJIcXg5X19lOVhrUDVJU1l4RGdoYUJPbzlJR01Sd1BNQkJoVFFadTc1X1NCYXBTWkEzLW9jYVQ2aVMybE1zSQ?oc=5",
     "source": "Business Standard",
@@ -1789,15 +1780,6 @@
     "label": "Positive"
    },
    {
-    "symbol": "SYRMA",
-    "title": "Syrma SGS Technology Share Price",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZd29FQmlSTndpYWg0b2xBOHpSY0JfcUtTSEpjZ2lSckREa3NiYnFDTThaRU04dThVWHRYdDhVR1htcDZUU0llQ3NfV1Z4WUJmWlkyRHhQVWZxSTdDTnZ1UFlkd2Fka2hzbjExTGVuU3U?oc=5",
-    "source": "Upstox",
-    "published": "2026-12-23 23:26",
-    "score": 0.0,
-    "label": "Neutral"
-   },
-   {
     "symbol": "MARKET",
     "title": "Sensex, Nifty open with marginal gains amid mixed global cues",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkl0cXhFRXQ2cURSWFZ1TlBtNm9jM0FLOG1oc2tLMFBGVU1pVkhIbEEyTEJtVndfaS1oajk5S0VFMmE2a1BMbTU1UE53R2l3U3J2SWVhNVV1aE1ZWTNFbU05U2NUajlYQlU1T1N5c3UxUWdtcUlfU2dSUkhzN0xaZ194Ti0tTndHMkx3Y2dNbw?oc=5",
@@ -1813,6 +1795,15 @@
     "source": "DD News",
     "published": "2026-12-23 19:55",
     "score": 0.103,
+    "label": "Neutral"
+   },
+   {
+    "symbol": "SYRMA",
+    "title": "Syrma SGS Technology Share Price",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZd29FQmlSTndpYWg0b2xBOHpSY0JfcUtTSEpjZ2lSckREa3NiYnFDTThaRU04dThVWHRYdDhVR1htcDZUU0llQ3NfV1Z4WUJmWlkyRHhQVWZxSTdDTnZ1UFlkd2Fka2hzbjExTGVuU3U?oc=5",
+    "source": "Upstox",
+    "published": "2026-12-23 17:58",
+    "score": 0.0,
     "label": "Neutral"
    },
    {
@@ -2020,6 +2011,15 @@
     "source": "PSU Watch",
     "published": "2026-12-23 04:54",
     "score": -0.477,
+    "label": "Negative"
+   },
+   {
+    "symbol": "MARKET",
+    "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObnRjeWpiQk9keVVFdnoyeHN6Q2lBVEdHa0EyeGpmcE9EMnFISDlMT2hBN3FWRWVDWUo4SjdFRGNHYU9ka3hpazBZOThMbFN3T0hmNE9xWElSMnBWZ1M5T3lCcDEtNElCSS1CZXJDV0ZjZzZOTzVkVnR2Qm5CTFhXZ1dNbk5pTUJ3Tml3bDZDUGN5QTN4V0hWOWF5NnR4emRGUzE3ZXh3dlhkaDBIUUFzVHgyWjlnU2tHekdLNWdRLW5fYUNmd0hBUng3d2NZYURPVGRWa3VJLVDSAeYBQVVfeXFMTmpUVVVtYy1ZX1hxVHBkUnR4NjFKVlZOUVgyS2o1a3d5NnFycXhtV1NVbkJuTHRwMEowZUg4N1BNeWlLWnVSOWxwSTd1Szl3ZFNFQWtzNVpDSDk0bTRTWmRuV2NCVWFTcGRzZmVwM2lLWGhZSGN1WUFUcWZ5R3R1S3dxeGRZVHJXZjVUZjNiZUt3NFNYSHVxNVZrR3ZEcVF6UmV0cngzUlVqMWlXUUVHRmhXdWd3bGhvU3FvSk1ZZEpockR1XzlvQVZTWWJrZzhSQVNjc3hnTFd1Vmd1VTh1S3E5Rjl0Zmc?oc=5",
+    "source": "The New Indian Express",
+    "published": "2026-12-23 04:43",
+    "score": -0.743,
     "label": "Negative"
    },
    {
@@ -2351,15 +2351,6 @@
     "title": "Syrma SGS Technology (NSEI:SYRMA) Stock Forecast & Analyst Predictions",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdkctWjFPZDVydlFqbGVBQmtXM184Ny1vUmw1dnFzSGNyTmNRRzd4dWVLTFZEeXNRbjRYdng5eXhaaGE4cDV3RHNBd21HeGJZYVhDbFU5anp4LURYeUFpeVV0bUk3ekF2NEtWN0NTTFRDekFwTUY5MEpoeGlobnNOWWxWMFVPVTdt?oc=5",
     "source": "Simply Wall St",
-    "published": "2026-12-22 08:00",
-    "score": 0.0,
-    "label": "Neutral"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com",
-    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
-    "source": "NSE India",
     "published": "2026-12-22 08:00",
     "score": 0.0,
     "label": "Neutral"
@@ -2863,7 +2854,7 @@
   "errors": []
  },
  "created": "2026-12-02T12:50:34",
- "last_updated": "2026-12-25T18:55:41",
+ "last_updated": "2026-12-25T20:06:49",
  "corp_actions": [],
  "fundamentals": {
   "AEROFLEX": {
@@ -2979,14 +2970,14 @@
  },
  "research": {
   "method": "auto",
-  "generated": "2026-12-25 18:55",
+  "generated": "2026-12-25 20:06",
   "title": "Stock by stock (auto-generated)",
   "stocks": {
    "AEROFLEX": {
     "symbol": "AEROFLEX",
     "name": "AEROFLEX INDUSTRIES LTD",
     "view": "Neutral to bullish",
-    "view_score": 0.45,
+    "view_score": 0.46,
     "tone": "spec",
     "summary": "14.4% below its 12-month high \u2014 consolidating after a big run.",
     "why": "Strong earnings growth, capacity, high volatility, fundraise",
