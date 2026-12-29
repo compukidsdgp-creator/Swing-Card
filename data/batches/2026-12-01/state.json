@@ -1364,7 +1364,7 @@
  },
  "entry_override": {},
  "news": {
-  "fetched": "2026-12-29 20:18",
+  "fetched": "2026-12-29 21:33",
   "days": 7,
   "items": [
    {
@@ -1375,24 +1375,6 @@
     "published": "2026-12-29 18:28",
     "score": -0.572,
     "label": "Negative"
-   },
-   {
-    "symbol": "SYRMA",
-    "title": "ICICI Life Insurance receives Rs 138.83 crore GST demand order, plans to file appeal",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY3h0eTZwdjRSMDk1amIxT2lfVncyY0lFLWlxMlhxQzZsMXV1SmIxNU5IdGhVNkZtSUlaSElBOGItRnRTNVMtTU5BU3dKWFJqUjNHV1l0T3pEeE0xVDR6Sjdxc2VsUkFSbW9zQmNWbEJyNUZ0dGxOMm5lOUVGUUtmaUZJSENxTE1iOVR1MTVGNFc1WVZEdE1tRnJnX2hvV0JmdEs0Q29QS3U0ZC1kdDhtWDltejdQRFJLWmxVTg?oc=5",
-    "source": "Business Upturn",
-    "published": "2026-12-29 14:39",
-    "score": 0.128,
-    "label": "Neutral"
-   },
-   {
-    "symbol": "SYRMA",
-    "title": "Syrma SGS Technology increases stake in Elcome Integrated Systems to 73.33%",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUdMcmJ6UDEtRDl4TWZZWjBaaFhocnJraVRNUTBxdHlxZElSYkhnamZCV05xMU1XaG5adllkeFB2VEQtSEN3RjB5QzFISnlrckw1Z1JLTmNnOVlFcGZLRFJjN09jNDNvZEh5RHBTREtFNHJmU1QtdDlhSWZSenIzTjE5R3lpd0NyN0lQUHZsTWJvV0cwVkpZcm44SWNhWHpTc3Zpb0pZQmg2Z1FWVy1ZUw?oc=5",
-    "source": "Business Upturn",
-    "published": "2026-12-29 14:28",
-    "score": 0.0,
-    "label": "Neutral"
    },
    {
     "symbol": "MARKET",
@@ -1558,6 +1540,15 @@
    },
    {
     "symbol": "MARKET",
+    "title": "Stock markets trade higher in early session on sustained foreign fund inflows",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2lMZjNEbWxIQ1lsQlBqdGpjVjhuRDUzR1JTYnRlc0xKejFBQmhjX1ZfdzVMZ0lKMGFQWkhlU3FIVXhHSFJxWEdXQUEtUEFQTVRVRTNVd0psZEw1eTNKdF9LX1pqWFRqVkhkeVZNVU00ZDdYSU9WNnF1aVJBOEtQUFpncFB2dFhOd2FuTEM0VEUxaXRkWWdKdGJUNFdZM3JKSmV6UG1n?oc=5",
+    "source": "DD News",
+    "published": "2026-12-29 05:52",
+    "score": 0.0,
+    "label": "Neutral"
+   },
+   {
+    "symbol": "MARKET",
     "title": "Sensex, Nifty decline in early trade as power, metal stocks drag markets lower",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0pVV0FOZUEtR0lXSEYtYmJfc2c2OWNXd19ocWV5bXowY0szLUhGRE5oSEo5UzVxdjRfSU5JTGNDUDVmNTRhTkhuUjdlem0wX1Z3VURFV0pEMGluRXhnWnlqM0tPNjBsdmJrdEdMMHVoTmt1WXY2b1ZHUlo3bzIwd2ZCNWczT2xqNEswZ2VERlVBQ0RHb0hxcjJicVB1bjN1bThXVA?oc=5",
     "source": "DD News",
@@ -1638,6 +1629,15 @@
     "label": "Positive"
    },
    {
+    "symbol": "SYRMA",
+    "title": "Half Yearly Results, Half yearly Earnings for M K Proteins",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWjhUcUdJYkIwRTA1b0t1OXo1M2UzTHBqRlRTQ2VraXkzeDFocXU0cHoybVowY1V4NlZ2cFJiMEhhZUlKaE9KN2htUGk3SFc5OVBFSldDRDFYMEUxcFFhZldFd0tHX0FxTW1Hcnh0VU5BSTJLc1h0VmhubEpjZVVFdklRYVd3LWJnRHVxbS1vdw?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-28 21:56",
+    "score": 0.0,
+    "label": "Neutral"
+   },
+   {
     "symbol": "AEROFLEX",
     "title": "VIKRAM THRMO Stock/Share price , NSE/BSE Forecast News and Live Quotes",
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPakNOWlNEbm1tZFlEY1h4dW9HWXB6V0NVMDBhLVJFdkJnQkFyekFMYjMxRHFRUzVjYzUwR0YxUjQtMHRWM1J1b3BrMUVnSzBqRk9QV1hrNG5IUzBUMDJuRTdPeC1icS1PYWk5UURPSEctc0tIWUhnOEdiaVZLa2lDeUMxcHVveWZfU3VySVFPcmtTWDBUUzI1NkZPUHFQZnoxY09NUE5xNkxETjNWSVdwaEFJMTFmVUNoVXNOR3BPZzd5N0pucTgwUDlOZU9sS3I1a3BMZjdfMERtWnd4OUE3S3NJaDY3ZHdNeV9JS3pKTlhQX3d1bnVPaElBeHhFQmJa?oc=5",
@@ -1657,15 +1657,6 @@
    },
    {
     "symbol": "MARKET",
-    "title": "Markets take a breather; Sensex slips 1,236 pts, Nifty down 365 amid global tensions",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVFvV3BzSy0tbV9ZUUJ0ZDdRVjM2UTQxUklCQkpiQjBkeFNsTmZlNzg4SkNwZExYWHExWFlsOUJTLVlHLTlLLVREdWtIX20yYzd1eTFOUFhSbzdwVzlqSmlGMFF1U0gzMDBpNVNwYkhvVmh0ajBNS2xhMkFQT3ZleENDTFVlbWxPSnVnWDVqT1NreFFKcW9YaWJHLVhYTGtqTllaVlo4RVVncUE?oc=5",
-    "source": "DD News",
-    "published": "2026-12-28 14:03",
-    "score": -0.34,
-    "label": "Negative"
-   },
-   {
-    "symbol": "MARKET",
     "title": "Sensex surges over 1,200 points, Nifty reclaims 23,800 as earnings optimism lifts markets",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemFlU2ZJdEF3NmRmVDZQd2E3MnBfQ2I2OUJXVDAtOEZzRXVDcy1YRDYwaTBQRGtXUFhTNnBxSktxZWJYcHNyaE9HeWw2bHJiOWp5cXFWcWtkdWx4dTNLUjdoNks3SDNNY1IxcW93cFdBLXdnMUlQRU1xWmh6UGVwWVVHV1lvUEZPNEZFTWN0UVFHajg5aHNWRGluUFh4S2o2eDRNQ2QxbG1yQjlYSFRfYVV3?oc=5",
     "source": "DD News",
@@ -1675,21 +1666,21 @@
    },
    {
     "symbol": "MARKET",
+    "title": "Stock markets trade marginally higher after US Fed rate hike; NSE IPO in focus",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcjhEMjNJeEx2ckRNZnFTcEFOSFpQTjhwY21Pc0dEOGJ3dGNBVk5UZjkwYzBNbVFyNVpKUjBjNFAxa2E2ZlZ1SU9KcnlnaWM0ZTRkVVpDaXphaGJDMjUzNjB6YWpCR29yWjl3U2xjMUhhbk45MkxWaWMzTmN4RFBaSFM3SFhydzhxS05kT095dG9fVWQzc1ZCNllVZXFqWDhzVkwxajF3?oc=5",
+    "source": "DD News",
+    "published": "2026-12-28 12:16",
+    "score": 0.0,
+    "label": "Neutral"
+   },
+   {
+    "symbol": "MARKET",
     "title": "Indian stock market bounces back! Sensex jumps 340 points, Nifty gains 110",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0NOa3h6emJuYmF0Qm5nNTNaTjZhQ3JuMFZJb0wxaERCdHFWTlJlbkV6WjRPNnNtMkJfMUJsenhvU0dDWHRMOUwtZVRTMDNqNHFKYV9uY1VKR1dBN2ctdEFwTlc3NFRIOEZGUnhwM1o1Z0wyNkszSlo5MWJEVEdoc3pVa0xRS2hBdzRmNEtGajBLNXlSeVZNTTZYSEZRZWlQelcwdlpsT2V6bmFrb3lIdlU4Tm1Kc0E?oc=5",
     "source": "Indiablooms",
     "published": "2026-12-28 12:13",
     "score": 0.822,
     "label": "Positive"
-   },
-   {
-    "symbol": "SYRMA",
-    "title": "R K Swamy Nine Monthly Results, Nine Monthly Earnings for R K Swamy",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM2xPV3lUQjMwYVpiMzRQZTJMV2NkQ1FQSG9hNndQdUNUb3JySEkxVGpCOEJMSXAxZmpueWdpNkhHamR4TzBCTE0yZUJZQXpHMjdGeGU4ODRNSWttUVhVd0pEZG1OSHA5UV9NMXpVcjRCc0pReGp1b3I1Uk5McDNscFU3R2wxaEhfYnZaWQ?oc=5",
-    "source": "The Economic Times",
-    "published": "2026-12-28 11:21",
-    "score": 0.0,
-    "label": "Neutral"
    },
    {
     "symbol": "MARKET",
@@ -1762,15 +1753,6 @@
     "published": "2026-12-28 05:11",
     "score": 0.382,
     "label": "Positive"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "Stock markets down in early trade dragged by banks, foreign fund outflows",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcUw2MnJkbG5UQTAxSHdJb1ZCRzVkbko4NHlRdXJWaFdOaFdxX09SX202QWpZUGhnTW54U2tPbkxyWGZmclROUnJLYV8wN3NhOGgycGZaNVQ5WFJCeUthOTdyTEQtbnNack5odnNIWUJmNDdjWUFFaTN1RDl6OVlLZ1ZFSkQ4cFEtQ0JHR3haQktSd2x2dllHSGpqSUpUQ3U5RkN0T05leGR2VXp1eHZxT2ltczV1ODVzQ0hYRW41cnFJQmRM?oc=5",
-    "source": "Deccan Herald",
-    "published": "2026-12-28 05:11",
-    "score": -0.052,
-    "label": "Neutral"
    },
    {
     "symbol": "IOLCP",
@@ -2556,6 +2538,15 @@
     "label": "Negative"
    },
    {
+    "symbol": "MARKET",
+    "title": "Sensex, Nifty Rebound as Crude Oil Prices Ease; Nifty Reclaims 25,500",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHVGVjAxdGZWeTVaWUJ2UFNOemRnOHRsZnlrX0ZLWEpDQVEtbVctWUR6QmFjRnlBSjZSZWhYb2xYWlFBTzkwUW4tZVUxQUxrcnZ0Y3BCZXdTRDVvakQ0a3g0aDREcnhLTTFhWXAtTHd0VW1keDdWbHBnUm1ndmJIa0FoV09jVk9iZXd3Si1sY3p3UGJnMnBvTVBSdDlsWWtUVERCemY3YXlZQWwtSVVpU1lB0gG3AUFVX3lxTE02OENhbGRCMFRIWEVJeldXNEJsd2JFYXRIbUVtYnVLdUpOdzhvYlkyYTZNWEpycTIzQ2pWaktQYnJUSV9NcmtlNWZLaWs0TkY0eDRZOUVHUm5jeEIzUDd4UUFMa0k5R05VWGY2RWxUSFBRSGdwUXFCTnVaWlNQSGRqWXdWOFdNYXBOTDFUV0UzUHBfbTFGQU00Sy02czBpWnB5a0g3THVHay15R3ZBYWdsRUc5WDZWQQ?oc=5",
+    "source": "Rediff MoneyWiz",
+    "published": "2026-12-23 19:34",
+    "score": 0.494,
+    "label": "Positive"
+   },
+   {
     "symbol": "LAURUSLABS",
     "title": "\u200bLaurus Labs - Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSnU4a191VmNGalBzU0d6T1kwVFRxM1d1Nks2VVFsc3RWcDhSMGlVSEVlb3BkcDQyR1hXckpEVGNiQmZmdGJSYWwwaDIyd28yb01McG1LUEo3Y1A5VF80V25DSURIUFBuY3NkeXhGVTNMbTBvZ0pWcmVUZldfLXNMc1EweGRXY2ZzYlhkZmVKQTBwVmU3eGFmRFVpVjNJWmk4ODBHelhPZTJjVGljeGhQOWlOOWxQakd6TGdwV2JhMjhxNURXVlJfdElPVGJqbXlpR0dyWG9BU1FQWGVEbS0xTmROTlF4MzBlZFBqZ1hNWno1QQ?oc=5",
@@ -2572,15 +2563,6 @@
     "published": "2026-12-23 13:59",
     "score": 0.0,
     "label": "Neutral"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "Closing Bell 23 December 2026: Sensex Snaps Two-Day Losing Streak, Gains 134 Points; Nifty Above 25,500",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVHBOQk5VRWxWbTRNS0tzZ2gzVGRKLWV0bUVJLWFnVUJZbVFYaW12OTlsMkxvbkkzYUVXZmxETEdfWVM0Wm4wMTZZQUZEODJwZTNma2ZjcVpXejF2ZG9Sdm5uaTRkUDBGMDBMNlg0WFlFR1FRTDV1TTJybEpDRWhtTDBRZlEweFRrTDFMbjAtdllfWW1TSGtwSzZ6dDZqRFZjRVpCM2RrLWVKRXV4NDRLWXdvRW50Ymdxc1VFbC10dWlfbW9EN2ttTXc0UW9EbHlXLXpUSVJHNFd0dw?oc=5",
-    "source": "Kotak Neo",
-    "published": "2026-12-23 11:45",
-    "score": 0.402,
-    "label": "Positive"
    },
    {
     "symbol": "MARKET",
@@ -2779,21 +2761,12 @@
     "published": "2026-12-23 00:30",
     "score": 0.0,
     "label": "Neutral"
-   },
-   {
-    "symbol": "AEROFLEX",
-    "title": "Aeroflex Industries Ltd. Market Cap \u2013 NSE:AEROFLEX",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VUFEySVVIdU83RU5UOUxFWGwwXzFzVWlNUXkwQnVTX203QjdscWFFUzN4ZXRlVGkxcFAtN2lBT2JxbG1EczZmUnNBeTIxTDZtSVVnRV9vOEp3MEhfaXRaMktaekR4Z3BUVWhxaDlrUXQyOWNzMXFYbVFTOA?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-22 21:28",
-    "score": 0.0,
-    "label": "Neutral"
    }
   ],
   "errors": []
  },
  "created": "2026-12-02T12:50:34",
- "last_updated": "2026-12-29T20:18:27",
+ "last_updated": "2026-12-29T21:33:07",
  "corp_actions": [],
  "fundamentals": {
   "AEROFLEX": {
@@ -2909,14 +2882,14 @@
  },
  "research": {
   "method": "auto",
-  "generated": "2026-12-29 20:18",
+  "generated": "2026-12-29 21:33",
   "title": "Stock by stock (auto-generated)",
   "stocks": {
    "AEROFLEX": {
     "symbol": "AEROFLEX",
     "name": "AEROFLEX INDUSTRIES LTD",
     "view": "Neutral to bullish",
-    "view_score": 0.5,
+    "view_score": 0.52,
     "tone": "spec",
     "summary": "14.4% below its 12-month high \u2014 consolidating after a big run.",
     "why": "Strong earnings growth, capacity, high volatility, fundraise",
@@ -3268,7 +3241,7 @@
     "symbol": "SYRMA",
     "name": "SYRMA SGS TECHNOLOGY LTD",
     "view": "Moderately bullish",
-    "view_score": 1.03,
+    "view_score": 1.04,
     "tone": "mod-bull",
     "summary": "9.4% below its 12-month high: a shallow pullback inside the uptrend.",
     "why": "Shallow pullback, strong earnings growth",
@@ -3296,18 +3269,6 @@
       "kind": "catalyst",
       "source": "The Financial Express",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaXBzU0tIMzVtaXlfeG5TNjd6aUpIWWZYaC1sZ2FtYkYwb2h6T2t4QlBrQW0wcDlLQWVhTFpIcFFsSS16akJUT2VwRjBGbzdiT0UzeWstM1lrVkNSdVc3c0hrVTdhN0trVkdHVFhxOHoyXy1vQ3htQjh4RFpLY2N3ZTdyd21RYmg3bk1td1hHYzc4Wjdncnk4ZkgxQkhCdURrUkhKblZSNVRpQ1NfUGNwdTBrSGlSdUxrX1VkQ2xMOWN6dDZGUF9lNzlBUE9MTzZmdUxEVGRWb05zdjVTbWdjTVFCa0PSAesBQVVfeXFMTnVGa2JPaFoxRHFudXU4WmNGWnBzaVczMVBxRDdPNFNwTWdYRHpNTlB5VXdMdFZMd0ZKSjRfejJTbG1WcUp5NWJMTThzdHJVUjZvVlp1VVNSbXQ1VDQ3NHExai00YzB5aF9KTkRRcXd3VVhoQ3JHVXpNZVNoQWRFeTNYUzdWVmJ3WXhrVmYzYmtLOWJZQU03TjYtU1BYQjNOa09pSHhxNHBGUzE2dldFTEZMbG9WVWdjN3Z4d2d0Z3RBSVlZWkM1TXJaMk83VWZhSGd0N1lKMDMzQUlkeVFpZGpYWlliLUpCdENZYw?oc=5"
-     },
-     {
-      "text": "[Order win] ICICI Life Insurance receives Rs 138.83 crore GST demand order, plans to file appeal",
-      "kind": "context",
-      "source": "Business Upturn",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY3h0eTZwdjRSMDk1amIxT2lfVncyY0lFLWlxMlhxQzZsMXV1SmIxNU5IdGhVNkZtSUlaSElBOGItRnRTNVMtTU5BU3dKWFJqUjNHV1l0T3pEeE0xVDR6Sjdxc2VsUkFSbW9zQmNWbEJyNUZ0dGxOMm5lOUVGUUtmaUZJSENxTE1iOVR1MTVGNFc1WVZEdE1tRnJnX2hvV0JmdEs0Q29QS3U0ZC1kdDhtWDltejdQRFJLWmxVTg?oc=5"
-     },
-     {
-      "text": "[Stake/Promoter] Syrma SGS Technology increases stake in Elcome Integrated Systems to 73.33%",
-      "kind": "context",
-      "source": "Business Upturn",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUdMcmJ6UDEtRDl4TWZZWjBaaFhocnJraVRNUTBxdHlxZElSYkhnamZCV05xMU1XaG5adllkeFB2VEQtSEN3RjB5QzFISnlrckw1Z1JLTmNnOVlFcGZLRFJjN09jNDNvZEh5RHBTREtFNHJmU1QtdDlhSWZSenIzTjE5R3lpd0NyN0lQUHZsTWJvV0cwVkpZcm44SWNhWHpTc3Zpb0pZQmg2Z1FWVy1ZUw?oc=5"
      },
      {
       "text": "Since entry: +0.37% (Day 19).",
