@@ -1419,7 +1419,7 @@
  },
  "entry_override": {},
  "news": {
-  "fetched": "2026-12-30 19:50",
+  "fetched": "2026-12-30 20:53",
   "days": 7,
   "items": [
    {
@@ -1765,15 +1765,6 @@
     "label": "Neutral"
    },
    {
-    "symbol": "MARKET",
-    "title": "Stock Markets Today: Sensex, Nifty Rebound Sharply",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLXdKY3RFU0pRd3B6OEg4Q2drZzBna1oxQ2NMOGN0ZzB6TWpyQkE4QjN4dGhybVN0UVo3VU5mUjczckRDUV9CMjRQYnNXTjVmMzRVZzlCSlpkUFAyV3BidTVDQ2hSd2I3d1o4Wks3clhFc3VQelFRYmpBejdZeEw1QzFtd0trSkt2VFplU0dYd3FwY3lZelBTQm1nUWVPb2VXTVlLZFRFMW8tbXJKNWhuWkNJRlIyVk92aURwOUlfRTZ3d1NTMWQ3Unp30gHMAUFVX3lxTE5WaGU1TnVreDk2dW5Ubi1weUtMM1ZpWmJzc1Q4ZXI4aHE5SVZDdEhSR1BtNm45RDd4X3NZUV90WXJpbG92VkhvWnk1RnZrOGd3M2VQWDBxaG5PTW5EX05kS0JVa3lDY0ZyX0o5UEJnVkttUGgzMjVIbGtSRDJMM05ubkQ5OXpvMVVvNVRlT1FZMWRYMEVxYTNqS0REUTlOQ1RZR0hXb3dhd05PbnlSN3ZLSmI2cmlaamRNcnp0Q3ZLaEw0N1BoQ0dYZS1Zdw?oc=5",
-    "source": "Rediff.com",
-    "published": "2026-12-30 05:17",
-    "score": 0.402,
-    "label": "Positive"
-   },
-   {
     "symbol": "LAURUSLABS",
     "title": "Why are Laurus Labs shares falling 6%? Explained",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTFIzR3E2eEZnZi1YT29UdnBrRHVtZGo4Z0o0UWwzZmVoRnQ4M1pYUjVGb1ZwSWhzdVBwTkIwQXJtMFVyR2JueENZTkJHbGx6bW00X0M4QmROZGt4SmpxRUlMUy1RYktpVDJuMkFmRkJqWVZVVGM5aHRycWh2RDdvVVA3VkhMNzR3WjZqYmJvODliMFdxNmpXZXdfTQ?oc=5",
@@ -1883,6 +1874,15 @@
    },
    {
     "symbol": "MARKET",
+    "title": "Stock Market Today: Gift Nifty, US Treasury Yields To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 30",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV1JtMnFRWTJoQkY3U3VJUnhBWWY1M2EwbEtxRXVCbmRCblZRVE9TZVFiNWZobnFRZU9UamNvTnZiVTVUbVJWc084d3h4THNKVnpjTXlucU9pMUxma3B0TVppRFY4WDJiTE5OUVNkVndscDNGb3N3VTBBVVhBakc1dXpxNTJSc0tHRy1KUVFCdjA4eS1DQng5VTV3enMtZWVTRDRQajVkRjhMelVxdlF4MjJCQXNsV3NRSC1DeFJyMlZROXpkRE9FdFZObGNHclhOLXNfSWdjNjVIV0ViZXdCeUhuMWgtUm4weXBUQ1REQ21IUWZpQm8wWFRoeS1sZ9IBhgJBVV95cUxPWnlYVEVPSmZjdEE2R0xnWHpBN3B3TUx3QVpqYTNZc2tvS1JNUUxKcTdYQ0dZMkF6eWwzTllwNFM5LW52ZEJxbnktWUd2NjkzWTBqQThwWG51WDRUSWNXUDlvRG1BZDZOcnFyQ1l5dzZqd19Xc0o5N2M3YWFST3AzMEticzY4Sy1OVS0yOEI4VWZzVmpIZ3NrSlBTb0ZSWFJyeUVOYVFwcWU4WElSVi1XS3gySUFIYVhfWmZyM0RScnZzV0dXMW5aSnQ5Y2h2eEpOeEl4cHpCblZUdTZMdlhNMGd2eTB2V1RKVVhPS2hQMjI2MnZwZzg2QVBwRGp5VGoyZklqN19R?oc=5",
+    "source": "NDTV Profit",
+    "published": "2026-12-30 01:20",
+    "score": 0.844,
+    "label": "Positive"
+   },
+   {
+    "symbol": "MARKET",
     "title": "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUmZ4YXNUOWJpZHZLeVUxOG9VSEQ5cy02T3VjdC1HZ2ZYMVNENFY5V2IxSm8tUTR5MFVtSGlDbXM5RXI2czFaQUwxNVJiYnl0WFFFd0pHWi0zclM3X0w3X3BJenQ3SzZtSFB0bGxoZ0RkYUItVHVWUGQ3cXNYNDJsbF93elVFRTZsYTktaUYyNWdaZzUtaXFNQjNFclRtQmpxV2pLSDd4UTZTZWpaYXBRUG9wWFBjT2p4TGtid3FwVEg2REVFWnp4ZFRQeDdpVDVocTNaYXhZdkhpZThtb3VLRGpDYWtxaXh3SFlpaDhqWWVxX2lzbGdLbVZwTXJzc3ZYUFBSR9IBigJBVV95cUxQVXVTWVhIazVrSWFabVRfOXNrRk4xVDBqS0ZWenhBWm5ydV9GSzZsb2RKbEVJbkdnX0REbGVpaUNLVWdja2hET2wyRnhoT05ycGhFdWJ0U0owQXhzUDVVUFJGVHhMX1ZXQUFSTm0wRFE3WjNWcFlwalBOLWs3cER3dFg2ZzJuR0VNbGhoWThRbDRvY3F4S1hGdzQwbWJGalU2dU5BTUFpdXA4NUZ4WmZ6WDM1MUNKcmctdnNGZENiNVR2dFRoNnhfT0Y4S0F2ZS1PUGtFUUpsd24xQWFIWHREYjNBOWJ1OFNvRVI5Q1U3dWdhSk5XY0duRXhMaVNPbUJLRHo2M1NZV0pUQQ?oc=5",
     "source": "Livemint",
@@ -1901,15 +1901,6 @@
    },
    {
     "symbol": "SYRMA",
-    "title": "Syrma SGS Technology Acquires Additional 13.33% Stake In Elcome, Raising Shareholding To 73.33%",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlFrd0ZiQUhHbXdmS2Y1M0M0T2hKRkdQdW1ydWFOOUVVZ1BydEsxRFJUY3ZCelVTVHdaMVNNNG1SRVNta2t3YUVCbzVIS2NxaFhwdnVZYjZaV2pTUl9XeW9uUkgxOGs0cFl1MjB0N0Z1b1hnSk1wbWdvdXdFLWRwNGM3bnBrdDNIM2Qyc2E2M1V3OFU0TUc2SThsNkJFNmlMdEp3dGJXUmFiR1NpbG5OekoxbWVWYUM2QWc?oc=5",
-    "source": "Sahi",
-    "published": "2026-12-29 14:40",
-    "score": 0.0,
-    "label": "Neutral"
-   },
-   {
-    "symbol": "SYRMA",
     "title": "Syrma SGS Technology increases stake in Elcome Integrated Systems to 73.33%",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUdMcmJ6UDEtRDl4TWZZWjBaaFhocnJraVRNUTBxdHlxZElSYkhnamZCV05xMU1XaG5adllkeFB2VEQtSEN3RjB5QzFISnlrckw1Z1JLTmNnOVlFcGZLRFJjN09jNDNvZEh5RHBTREtFNHJmU1QtdDlhSWZSenIzTjE5R3lpd0NyN0lQUHZsTWJvV0cwVkpZcm44SWNhWHpTc3Zpb0pZQmg2Z1FWVy1ZUw?oc=5",
     "source": "Business Upturn",
@@ -1920,8 +1911,8 @@
    {
     "symbol": "IOLCP",
     "title": "IOL Chemicals and Pharmaceuticals Completes USFDA Inspection at Barnala Facility with One Observation",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kZWZRVnlQVmpBVzFvWEpNODJwY2RNWnh4eGxvLWpPc0dDQzFGdk15bElHRkNrOGVxOTdN?oc=5",
-    "source": "Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNXh4UEMyRjg4Y2plOEhZaUNMVlJFZVdJc0NfS1NzN2swcDMxdFNUZWhaRlR3d2JtZWhKZXYxUWp5Ujg4TmhxSmRLdlBhWkdrSTFpUXBDRmlDMnJZaFlsV0x1aDNHY283WE9xRVBqZk9UajhqdzdRaXNjWGZ4bFZBX1FxWkk3bVNmVTZYZ2tsc2VBOUpiVWxTa3MwM0s?oc=5",
+    "source": "EquityBulls",
     "published": "2026-12-29 12:29",
     "score": 0.0,
     "label": "Neutral"
@@ -2270,12 +2261,12 @@
    },
    {
     "symbol": "SYRMA",
-    "title": "Syrma SGS Technology Share Price: Price Fall and Valuation",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOXlSRG9rOVpaLXdqWEJDMkw1R0FNU3lQUHJISUdCektfakVCeGFUOVpTWmd5YXk5Y3VlOGdOU2Z6Sk8zWWRKZFNkb1FHaWxYeTFJcUZKaEZlMTNTYjZxWnMzU2JYMzdXYzZ5dlZDcGlFMkdLRml0SnBxMFhLMXhfMlU4bw?oc=5",
-    "source": "Univest",
+    "title": "Market News: Share Market Today, NIFTY, BSE/NSE LIVE, Sensex Today, Latest Share Market News Live Updates",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2eURra0RNN0hZR0ZxYmMxV00ycGZkVS14M1JaTGFnc2lGeVdLS3NUaDQ0Q0pKSkpLbDcwMUhQN1lwcHJNbmc?oc=5",
+    "source": "Livemint",
     "published": "2026-12-28 08:00",
-    "score": -0.34,
-    "label": "Negative"
+    "score": 0.532,
+    "label": "Positive"
    },
    {
     "symbol": "SANSERA",
@@ -2402,15 +2393,6 @@
     "published": "2026-12-28 01:21",
     "score": 0.842,
     "label": "Positive"
-   },
-   {
-    "symbol": "MARKET",
-    "title": "A \u20b9500 grocery basket in 2009. Can you guess the December bill?",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUm42NDFnU0VXTlFad3Z1YU1SSUtIOFU0ZzhuR1ZlZjhMVUpQS0pkaHE1Xy1JUkV0d1dDNk5HUmRFdnF0N0c3SlpXc0VobUl6TE1nRlA5YXQ3U2RkZ1RINmQ3S3ZsdjRUbGxCU0ZGQzlwZmVaR2Jzc3M2S2g3Ym1YUHRrdS1MeDF6OE5CZy1zRllKUmZoUFM0eDNIeXJEZFZxLTJuaXZyTl90QXFXWXFDYmRkeXlJWTNYNDVQVHRoLWdCdUVkdFhB?oc=5",
-    "source": "BusinessLine",
-    "published": "2026-12-28 01:04",
-    "score": 0.0,
-    "label": "Neutral"
    },
    {
     "symbol": "MARKET",
@@ -2936,6 +2918,15 @@
    },
    {
     "symbol": "MARKET",
+    "title": "Carlsberg India shares can brew up to 41% returns amid slew of 'Buy' calls",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPekJuMWt3eW1ydmFaMGhUSDJpcVZqT2lpWHlZZTVWWUtMZVQ4ZE9fTi1KVFQ1amZBS3JaUzFhOS1SOU8teFlraVFJV1YtenRLaHE0dEItTUEzY0M2eE1HY3FJaWd1SXlEVmpHUzhzY0tfaUI0MTd6eWxMOS1SYmxuTVltRndqOTN0S3lpU0xjZThPVXVyZFRVSWRaeTJ2TDFfM19JOTBvdUFZR2tNUWdUX2RucTJlaGhkLTN2UGlBQ09GazNEVzFfOVJrMVFQRXVFNV9hc9IB2gFBVV95cUxQb3VSZk9XbjZGbFhmZjBHVjNUelVXdE1uUzRrTDM0Wmpqc0lmMWhNdGVFVWtIUEprb2FBWTZQWjRmMnhvQU9yT3FIMUNrZmpZVVQ3MTEwTDlheEdCZkJmaE5acXdPMzVjcFUxOXBmUDA4ZHpZRkRwcGdfdXk2bUd1ZlpJR3ZuZUhYMUFGSEpGeDR4ZFJ4eHZWOE1jWE9NWGF0Rkh3N29BU1p1Tk96Z3RQTGxaLWJYMTRRWllYR1VJREJjNzJVUFBLUlpGTTRLWEM4dWhIWnQwTnUzZw?oc=5",
+    "source": "Business Standard",
+    "published": "2026-12-24 04:49",
+    "score": 0.296,
+    "label": "Positive"
+   },
+   {
+    "symbol": "MARKET",
     "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONXhEUUJXeVMyRnh3Y0wwYXVXV2xpYmhvZDRTTlhfZkUtb21FaWJ4RzZpQVhIQXhvWjBXXzNhQnFRQWxiajBNVlVhQ1BpZTBoYWFzWnhNempiVDYtLUlxV0E1ODdBSjRsaUxXNGRSRHh4cUZQZ0xlRHdmcEVRcVdlMzZfUmlma2pxVDFyUFJNOEx1X3doNXM2eExyR2lxSlNOTVZIUzMxRTB6V0ZLZENqNnJab1I0ZnMtdVctcm04YmJ2eFB4MllxZUFYMA?oc=5",
     "source": "ANI News",
@@ -2983,7 +2974,7 @@
   "errors": []
  },
  "created": "2026-12-02T12:50:34",
- "last_updated": "2026-12-30T19:50:09",
+ "last_updated": "2026-12-30T20:53:24",
  "corp_actions": [],
  "fundamentals": {
   "AEROFLEX": {
@@ -3099,7 +3090,7 @@
  },
  "research": {
   "method": "auto",
-  "generated": "2026-12-30 19:50",
+  "generated": "2026-12-30 20:53",
   "title": "Stock by stock (auto-generated)",
   "stocks": {
    "AEROFLEX": {
@@ -3449,8 +3440,8 @@
      {
       "text": "[Regulatory] IOL Chemicals and Pharmaceuticals Completes USFDA Inspection at Barnala Facility with One Observation",
       "kind": "context",
-      "source": "Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kZWZRVnlQVmpBVzFvWEpNODJwY2RNWnh4eGxvLWpPc0dDQzFGdk15bElHRkNrOGVxOTdN?oc=5"
+      "source": "EquityBulls",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNXh4UEMyRjg4Y2plOEhZaUNMVlJFZVdJc0NfS1NzN2swcDMxdFNUZWhaRlR3d2JtZWhKZXYxUWp5Ujg4TmhxSmRLdlBhWkdrSTFpUXBDRmlDMnJZaFlsV0x1aDNHY283WE9xRVBqZk9UajhqdzdRaXNjWGZ4bFZBX1FxWkk3bVNmVTZYZ2tsc2VBOUpiVWxTa3MwM0s?oc=5"
      },
      {
       "text": "Since entry: -14.02% (Day 20).",
@@ -3464,7 +3455,7 @@
     "symbol": "SYRMA",
     "name": "SYRMA SGS TECHNOLOGY LTD",
     "view": "Moderately bullish",
-    "view_score": 0.96,
+    "view_score": 1.04,
     "tone": "mod-bull",
     "summary": "9.4% below its 12-month high: a shallow pullback inside the uptrend.",
     "why": "Shallow pullback, strong earnings growth, guidance",
